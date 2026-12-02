@@ -11,6 +11,12 @@ fan wiki, and a **short clip** of the scene, embedded from YouTube.
 It covers *Game of Thrones*, *House of the Dragon* and the legends in between: 75 events, 63 characters
 (55 people and 8 dragons), 13 kinds of animation.
 
+<p align="center">
+  <img src="docs/screenshots/01-timeline-and-characters.png" width="900" alt="Westeros Through Time: portrait tokens of the Lannisters, Sansa, Petyr and Oberyn on the map at 300 AC, with the timeline underneath">
+  <br>
+  <em>300 AC: the characters at the Purple Wedding, with the timeline and its event ticks underneath.</em>
+</p>
+
 > **Unofficial, non-commercial fan project.** Not affiliated with HBO, Warner Bros. or George R.R. Martin.
 > See [Fan-made, with thanks](#fan-made-with-thanks) and [ATTRIBUTION.md](ATTRIBUTION.md).
 
