@@ -9,3 +9,6 @@ web/audio/*
 !web/audio/.gitkeep
 # scene-lab recordings (large GIFs, made locally)
 previews/
+.local/
+infra/node_modules/
+infra/cdk.out/

@@ -37,8 +37,8 @@ cd westeros-through-time
 python3 tools/serve.py 8090
 ```
 
-Open <http://127.0.0.1:8090>. The page loads Leaflet from unpkg, the map tiles from CARTO and the clips from
-YouTube, so it needs an internet connection. (`tools/serve.py` is a tiny web server that disables caching, which
+Open <http://127.0.0.1:8090>. The page loads the map tiles from CARTO and the clips from YouTube, so it needs an internet
+connection (Leaflet is included in `web/vendor/`). (`tools/serve.py` is a tiny web server that disables caching, which
 is handy while editing. Any static file server pointed at `web/` works too.)
 
 ### Using it
@@ -55,8 +55,9 @@ is handy while editing. Any static file server pointed at `web/` works too.)
 ### Host it for friends
 
 `web/` is a plain static site, so anything that serves files works (GitHub Pages, Netlify, an S3 bucket, `python3 -m
-http.server` on a home server). Publish the contents of `web/`. Please keep it a **private, non-commercial** project
-shared with friends: the pictures and clips belong to their owners (see below).
+http.server` on a home server). For a free `cloudfront.net` link, this repo includes a locked-down AWS setup (private S3 bucket behind
+CloudFront, no backend, strict security headers, cost alarms, optional visit logs): see **[docs/aws.md](docs/aws.md)**. The pictures and
+clips belong to their owners (see below), so please keep it a non-commercial fan project.
 
 ### Theme song (bring your own)
 
@@ -93,7 +94,8 @@ clip that stopped working, a better animation. Open an issue or a pull request. 
 | `web/src/scenes/` | One animation module per event type, plus shared drawing helpers |
 | `web/lab.html` | The **scene lab**: preview one animation on its own, scrub it, loop it, record a GIF |
 | `web/portraits/` | One picture per character, `<character_id>.jpg` |
-| `tools/` | `build_data.py` (validate + build) · `new.py` · `remove.py` · `serve.py` · `make_credits.py` · `make_portraits.py` · map tools |
+| `infra/` | The AWS CDK stack for hosting (see [docs/aws.md](docs/aws.md)) |
+| `tools/` | `build_data.py` (validate + build) · `new.py` · `remove.py` · `serve.py` · `make_credits.py` · `make_portraits.py` · `deploy.sh` · `traffic.py` · map tools |
 | `docs/` | [Portrait credits](docs/portrait-credits.md) · [video credits](docs/video-credits.md) · the story spine (how events were chosen) |
 | `archive/` | An earlier attempt at a hand-drawn basemap. Not used, kept for reference |
 
@@ -126,7 +128,7 @@ This project stands on other people's work:
 - **The clips:** every scene clip is **embedded from YouTube** and belongs to HBO and the uploaders who shared it.
   Nothing is downloaded or re-hosted. Thank you to every one of them, listed in
   [docs/video-credits.md](docs/video-credits.md).
-- **Libraries:** [Leaflet](https://leafletjs.com) (BSD-2).
+- **Libraries:** [Leaflet](https://leafletjs.com) (BSD-2), included in `web/vendor/leaflet/`.
 - **The animations** are drawn entirely in code for this project, with faceless figures and silhouettes.
 
 *Game of Thrones* and *House of the Dragon* are HBO properties. No episode footage, script or music is distributed in

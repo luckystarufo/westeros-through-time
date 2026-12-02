@@ -27,7 +27,7 @@ uploaded it, listed in [docs/video-credits.md](docs/video-credits.md). The theme
 
 ## Libraries
 
-- [Leaflet](https://leafletjs.com) 1.9.4 (BSD-2-Clause), loaded from unpkg.
+- [Leaflet](https://leafletjs.com) 1.9.4 (BSD-2-Clause), copied unchanged into `web/vendor/leaflet/` (its licence is there too).
 
 ## Our own work
 
