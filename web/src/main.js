@@ -46,8 +46,12 @@ const fitLimits = () => {
   map.invalidateSize();
   map.setMinZoom(Math.min(8, Math.max(2, map.getBoundsZoom(SHEET_BOUNDS, false, L.point(24, 24)))));
 };
-// Fit Westeros into view, and keep re-fitting when the window is resized — until the user pans or zooms themselves.
-const homeView = () => map.fitBounds([[-11, 3], [43, 29]], { paddingTopLeft: [150, 0] });
+// Show the whole map sheet, with the middle of the sheet in the middle of the screen, and keep re-fitting when the window is resized — until the user pans or zooms themselves.
+const homeView = () => {
+  map.setMaxBounds(null); // (the pan limits would otherwise shove the sheet back to the middle of the whole screen)
+  map.fitBounds(SHEET_BOUNDS, { paddingTopLeft: [8, 8], paddingBottomRight: [8, (document.querySelector("footer")?.offsetHeight || 0) + 8], animate: false }); // the timeline bar covers the bottom of the map: centre the sheet in what is left
+  map.setMaxBounds(L.latLngBounds(TILE_BOUNDS.getSouthWest(), TILE_BOUNDS.getNorthEast()).extend(map.getBounds())); // the pan limits always include this starting view
+};
 let userMoved = false;
 for (const ev of ["pointerdown", "wheel", "touchstart"]) document.getElementById("map").addEventListener(ev, () => { userMoved = true; }, { passive: true });
 fitLimits();
