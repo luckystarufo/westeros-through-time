@@ -4,6 +4,7 @@
 // simple shapes: no artwork. Nobody is drawn as a likeness: people are faceless generic figures (or dots), dragons and ships are plain silhouettes.
 
 import { sceneSize } from "./sceneSize.js";
+import { LITE } from "./perf.js";
 import { SCENES } from "./scenes/index.js";
 import { clamp, ease, glow, hash } from "./scenes/helpers.js";
 
@@ -17,7 +18,11 @@ export const SceneLayer = L.Layer.extend({
     map.on("move zoomend viewreset", this._place, this);
     map.on("resize", this._resize, this);
     this._resize();
-    const loop = (ms) => { this._draw(ms / 1000); this._raf = requestAnimationFrame(loop); };
+    const loop = (ms) => {
+      this._raf = requestAnimationFrame(loop);
+      if (LITE && ms - (this._lastDraw || 0) < 33) return; // light mode: about 30 frames a second
+      this._lastDraw = ms; this._draw(ms / 1000);
+    };
     this._raf = requestAnimationFrame(loop);
   },
   onRemove(map) {
@@ -34,7 +39,7 @@ export const SceneLayer = L.Layer.extend({
     return null;
   },
   _resize() {
-    const size = this._map.getSize(), dpr = window.devicePixelRatio || 1, c = this._canvas;
+    const size = this._map.getSize(), dpr = Math.min(window.devicePixelRatio || 1, LITE ? 1.5 : 4), c = this._canvas;
     c.width = size.x * dpr; c.height = size.y * dpr; c.style.width = size.x + "px"; c.style.height = size.y + "px";
     this._dpr = dpr; this._place();
   },

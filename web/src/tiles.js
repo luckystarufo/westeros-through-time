@@ -3,6 +3,7 @@
 // CARTO keeps all the cartography (relief shading, rivers, mountains, labels); we only remap its colours, pixel by pixel.
 // Tiles are fetched with CORS so the canvas can be read. Anything outside the sheet is black.
 import { treeify } from "./trees.js";
+import { LITE } from "./perf.js";
 const TILE_URL = "https://cartocdn-gusc.global.ssl.fastly.net/ramirocartodb/api/v1/map/named/tpl_756aec63_3adb_48b6_9d14_331c6cbc47cf/all/{z}/{x}/{y}.png";
 
 // A colour ramp as a 256-entry lookup table: input is the pixel's brightness (0..255), output an RGB colour.
@@ -102,7 +103,7 @@ function paintTile(coords, size, labels, tile, done) {
     const px = ctx.getImageData(0, 0, size.x, size.y), n = 2 ** coords.z, fx = new Float32Array(size.x), fy = new Float32Array(size.y);
     for (let i = 0; i < size.x; i++) { const lon = ((coords.x + (i + 0.5) / size.x) / n) * 360 - 180; fx[i] = lon >= SHEET.west && lon <= SHEET.east ? 1 : 0; }
     for (let j = 0; j < size.y; j++) { const lat = (Math.atan(Math.sinh(Math.PI * (1 - (2 * (coords.y + (j + 0.5) / size.y)) / n))) * 180) / Math.PI; fy[j] = lat >= SHEET.south && lat <= SHEET.north ? 1 : 0; }
-    if (!location.search.includes("notrees")) treeify(px.data, size.x); // forest circles -> pines
+    if (!LITE && !location.search.includes("notrees")) treeify(px.data, size.x); // forest circles -> pines
     recolor(px.data, size.x, fx, fy);
     ctx.putImageData(px, 0, 0);
     drawLabels(ctx, size.x, coords, labels, fx, fy);

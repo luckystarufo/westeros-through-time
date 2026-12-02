@@ -6,6 +6,7 @@ import { dragon } from "./scenes/helpers.js";
 import { AtlasTiles, SHEET } from "./tiles.js";
 import { buildOverlays } from "./overlays.js";
 import { PLACE_ICONS } from "./placeIcons.js";
+import { LITE } from "./perf.js";
 
 const L = window.L;
 const $ = (id) => document.getElementById(id);
@@ -492,22 +493,27 @@ const play = $("play");
 const audio = new Audio();
 audio.loop = true;
 audio.volume = 0.7;
+audio.preload = "auto";
 let audioReady = false;
-const muteBtn = $("mute");
+const muteBtn = $("mute"), musicHint = $("music-hint");
+const showHint = (on) => { musicHint.hidden = !on; }; // "Tap for music": shown when the browser refused to start the song
 (async () => {
   for (const name of ["theme.mp3", "theme.m4a", "theme.ogg", "theme.wav"]) {
     try {
       const r = await fetch(`audio/${name}`);
       // a dev server may answer 200 with the page for a missing file, so check the type too
       if (!r.ok || !(r.headers.get("content-type") || "").startsWith("audio")) continue;
+      // the file is big (about 1.6 MB): show the button at once, as "loading", so a slow phone connection is not mistaken for no music
+      muteBtn.hidden = false; muteBtn.disabled = true; muteBtn.textContent = "⏳"; muteBtn.title = "Loading the music…";
       // load as a blob so seeking always works, even on servers without Range support
       audio.src = URL.createObjectURL(await r.blob());
       await new Promise((res, rej) => { audio.onloadedmetadata = res; audio.onerror = rej; });
       runSeconds = audio.duration;
       audioReady = true;
-      muteBtn.hidden = false;
+      muteBtn.disabled = false; muteBtn.textContent = audio.muted ? "🔇" : "🔊"; muteBtn.title = "Mute / unmute music";
+      if (raf) syncAudio(); // the timeline started playing while the song was still loading
       return;
-    } catch { /* try next */ }
+    } catch { muteBtn.hidden = true; /* try next */ }
   }
 })();
 muteBtn.onclick = () => {
@@ -520,10 +526,12 @@ function syncAudio() {
   const target = (pos * audio.duration) % audio.duration; // keep the song lined up with the timeline
   if (Math.abs(audio.currentTime - target) > 0.6) audio.currentTime = target;
   audio.playbackRate = speed; // the song follows the speed so it stays lined up with the timeline
-  audio.play().catch(() => {});
+  audio.play().then(() => showHint(false)).catch((e) => { if (e && e.name === "NotAllowedError") showHint(true); });
 }
+// Phones only allow sound that starts from a tap: if the browser refused, a tap anywhere on the page starts the song
+for (const type of ["pointerup", "touchend", "click"]) addEventListener(type, () => { if (audioReady && raf && audio.paused) syncAudio(); }, true);
 
-let raf = 0, last = 0, speed = 1; // play speed: x0.5 .. x2 (the Speed dropdown on the bar)
+let raf = 0, last = 0, speed = 1, lastFrame = 0; // play speed: x0.5 .. x2 (the Speed dropdown on the bar)
 function markState() {
   play.textContent = raf ? "❚❚" : "▶";
   play.setAttribute("aria-label", raf ? "Pause" : "Play");
@@ -531,8 +539,10 @@ function markState() {
 // the chosen playback speed is remembered between visits (in this browser)
 try { const saved = localStorage.getItem("wtt-speed"); if (saved && [...$("speed").options].some((o) => o.value === saved)) { $("speed").value = saved; speed = +saved; } } catch {}
 $("speed").addEventListener("change", (ev) => { speed = +ev.target.value; if (audioReady) audio.playbackRate = speed; try { localStorage.setItem("wtt-speed", ev.target.value); } catch {} });
-function stop() { cancelAnimationFrame(raf); raf = 0; if (audioReady) audio.pause(); markState(); }
+function stop() { cancelAnimationFrame(raf); raf = 0; if (audioReady) audio.pause(); showHint(false); markState(); }
 function tick(ts) {
+  if (LITE && ts - lastFrame < 33) { raf = requestAnimationFrame(tick); return; } // light mode: about 30 updates a second is plenty
+  lastFrame = ts;
   const p = pos + (((ts - last) / 1000) * speed) / runSeconds; last = ts;
   setPos(p);
   if (p >= 1) return stop();

@@ -51,6 +51,7 @@ is handy while editing. Any static file server pointed at `web/` works too.)
 - Click an animation to open its **event card**: summary, who is involved and the clip. Click a token for the
   **character card**. You can drag the corner of a card to resize it.
 - The bottom bar hides itself when the mouse leaves it.
+- On phones the app switches to a **light mode** by itself (about 30 frames a second, a lower-resolution scene layer, plain map forests). Add `?lite=1` to the address to try it on a computer, or `?lite=0` to turn it off. If the browser blocks the music, a "Tap for music" chip appears; tap anywhere to start it.
 
 ### Host it for friends
 

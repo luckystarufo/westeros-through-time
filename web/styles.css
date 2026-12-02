@@ -4,6 +4,7 @@
 }
 * { box-sizing: border-box; }
 html, body { height: 100%; margin: 0; }
+html { touch-action: manipulation; } /* no double-tap-to-zoom delay on taps (pinch zoom and scrolling still work) */
 body { background: var(--bg); color: var(--ink); font-family: Georgia, "Times New Roman", serif; display: flex; flex-direction: column; }
 header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; padding: 10px 16px; border-bottom: 1px solid #2e2720; }
 h1 { margin: 0; font-size: 1.3rem; letter-spacing: .12em; text-transform: uppercase; }
@@ -59,6 +60,8 @@ footer { padding-bottom: 28px !important; position: fixed; left: 0; right: 0; bo
 .transport .play { width: 56px; height: 56px; border-color: var(--got); color: var(--got); font-size: 1.3rem; padding: 0; }
 #year { font-size: 1.6rem; letter-spacing: .06em; min-width: 9ch; }
 .right { justify-self: end; display: flex; align-items: center; gap: 12px; }
+#music-hint { font-size: .8rem; color: var(--got); border: 1px solid var(--got); border-radius: 14px; padding: 4px 10px; white-space: nowrap; }
+#mute:disabled { opacity: .6; cursor: default; }
 #mute { background: none; border: 1px solid #5a4e3f; border-radius: 50%; width: 36px; height: 36px; font-size: 1rem; cursor: pointer; color: var(--ink); }
 .track-wrap { position: relative; padding-top: 50px; }
 #eras { position: absolute; left: 0; right: 0; top: 0; height: 18px; font-size: .72rem; color: #cfc8b0; }
