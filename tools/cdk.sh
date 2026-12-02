@@ -11,7 +11,9 @@ docker image inspect $IMAGE >/dev/null 2>&1 || docker build -q -t $IMAGE tools/c
 ENTRY=cdk
 if [ "${1:-}" = "--npm" ]; then ENTRY=npm; shift; fi
 
-exec docker run --rm -i \
+TTY=""; [ -t 0 ] && TTY="-t"   # a real terminal lets the CDK ask "deploy these changes? (y/n)"
+
+exec docker run --rm -i $TTY \
   -v "$PWD:/work" \
   -v "$HOME/.aws:/root/.aws:ro" \
   -e AWS_PROFILE -e AWS_REGION -e AWS_DEFAULT_REGION \
