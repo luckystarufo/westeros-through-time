@@ -17,6 +17,12 @@ It covers *Game of Thrones*, *House of the Dragon* and the legends in between: 7
   <em>300 AC: the characters at the Purple Wedding, with the timeline and its event ticks underneath.</em>
 </p>
 
+<p align="center">
+  <img src="docs/screenshots/02-event-card-with-clip.png" width="900" alt="The event card for Daenerys lands at Dragonstone, with its animation on the map and the embedded YouTube clip">
+  <br>
+  <em>An event: the animated scene on the map, and its card with the people involved and the embedded clip.</em>
+</p>
+
 > **Unofficial, non-commercial fan project.** Not affiliated with HBO, Warner Bros. or George R.R. Martin.
 > See [Fan-made, with thanks](#fan-made-with-thanks) and [ATTRIBUTION.md](ATTRIBUTION.md).
 
@@ -124,7 +130,7 @@ This project stands on other people's work:
 - **The animations** are drawn entirely in code for this project, with faceless figures and silhouettes.
 
 *Game of Thrones* and *House of the Dragon* are HBO properties. No episode footage, script or music is distributed in
-this repository. If you are a rights holder and want something removed, please open an issue.
+this repository (the one screenshot of an event card shows the frame of an embedded clip). If you are a rights holder and want something removed, please open an issue.
 
 ## License
 
