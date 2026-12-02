@@ -511,14 +511,11 @@ const showHint = (on) => { musicHint.hidden = !on; }; // "Tap for music": shown 
       // a dev server may answer 200 with the page for a missing file, so check the type too
       if (!r.ok || !(r.headers.get("content-type") || "").startsWith("audio")) continue;
       // the file is big (about 1.6 MB): show the button at once, as "loading", so a slow phone connection is not mistaken for no music
-      muteBtn.hidden = false; muteBtn.disabled = true; muteBtn.textContent = "…"; muteBtn.title = "Loading the music…";
+      muteBtn.hidden = false; muteBtn.disabled = true; muteBtn.textContent = "⏳"; muteBtn.title = "Loading the music…";
       // load as a blob so seeking always works, even on servers without Range support
       audio.src = URL.createObjectURL(await r.blob());
-      // The song is ready to play as soon as it has downloaded. Some phone browsers (iPhone Safari, data-saver modes) do not read its length until the first
-      // tap on play, so we must not wait for that: the length is picked up whenever the browser reports it, and the timeline follows it from then on.
-      audio.onloadedmetadata = () => { if (isFinite(audio.duration) && audio.duration > 1) { runSeconds = audio.duration; if (raf) syncAudio(); } };
-      audio.onerror = () => { audioReady = false; muteBtn.hidden = true; };
-      if (isFinite(audio.duration) && audio.duration > 1) runSeconds = audio.duration;
+      await new Promise((res, rej) => { audio.onloadedmetadata = res; audio.onerror = rej; });
+      runSeconds = audio.duration;
       audioReady = true;
       muteBtn.disabled = false; muteBtn.textContent = audio.muted ? "🔇" : "🔊"; muteBtn.title = "Mute / unmute music";
       if (raf) syncAudio(); // the timeline started playing while the song was still loading
@@ -533,10 +530,8 @@ muteBtn.onclick = () => {
 };
 function syncAudio() {
   if (!audioReady) return;
-  if (isFinite(audio.duration) && audio.duration > 1) { // (until the browser reports the length, the song just starts from the beginning)
-    const target = (pos * audio.duration) % audio.duration; // keep the song lined up with the timeline
-    if (Math.abs(audio.currentTime - target) > 0.6) audio.currentTime = target;
-  }
+  const target = (pos * audio.duration) % audio.duration; // keep the song lined up with the timeline
+  if (Math.abs(audio.currentTime - target) > 0.6) audio.currentTime = target;
   audio.playbackRate = speed; // the song follows the speed so it stays lined up with the timeline
   audio.play().then(() => showHint(false)).catch((e) => { if (e && e.name === "NotAllowedError") showHint(true); });
 }
