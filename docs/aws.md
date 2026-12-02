@@ -64,6 +64,18 @@ tools/teardown.sh          # delete it all
 Only `web/` is published, without the theme song, the scene lab (`lab.html`) or any file type that isn't on the allowlist in
 `tools/deploy.sh`.
 
+### The theme song (opt-in)
+
+The theme is a copyrighted recording, so a normal deploy leaves it out (the app then plays silently). To publish **your own copy**
+for your friends, put it at `web/audio/theme.mp3` and run:
+
+```bash
+tools/deploy.sh --with-audio     # asks you to type "yes", because anyone with the link can then play and download the file
+```
+
+It never goes to GitHub (the folder is git-ignored), and the security policy already allows it. A later plain `tools/deploy.sh` removes
+it from the site again, so you have to repeat `--with-audio` on every deploy that should keep it.
+
 ## Seeing who visited
 
 CloudFront access logs go to a separate private bucket and are deleted after 90 days. To read them:
