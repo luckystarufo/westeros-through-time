@@ -83,6 +83,12 @@ footer { padding-bottom: 28px !important; position: fixed; left: 0; right: 0; bo
 #slider::-webkit-slider-thumb { -webkit-appearance: none; width: 34px; height: 34px; margin-top: -10px; border-radius: 50%; background: #fff3cf; border: 4px solid var(--got); box-shadow: 0 2px 10px #000c; }
 #slider::-moz-range-thumb { width: 26px; height: 26px; border-radius: 50%; background: #fff3cf; border: 4px solid var(--got); box-shadow: 0 2px 10px #000c; }
 #slider:active::-webkit-slider-thumb { transform: scale(1.12); }
+/* the arrow tab on top of the timeline bar: hides / shows the bar (the tab rides on the bar's top edge, --fh is the bar's visible height) */
+#foot-toggle { position: fixed; left: 50%; bottom: var(--fh, 0px); transform: translateX(-50%); z-index: 2050; width: 68px; height: 24px; padding: 0; display: grid; place-items: center;
+  background: #080605; color: var(--muted); border: 1px solid #2e2720; border-bottom: 0; border-radius: 12px 12px 0 0; cursor: pointer; transition: bottom .35s ease, color .2s; }
+#foot-toggle::before { content: ""; width: 8px; height: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); }
+#foot-toggle[aria-expanded="false"]::before { transform: translateY(2px) rotate(-135deg); }
+#foot-toggle:hover, #foot-toggle:focus-visible { color: var(--got); }
 .credit { position: fixed; left: 0; right: 0; bottom: 0; z-index: 2100; padding: 4px 16px 5px; font-size: .65rem; color: #666; background: #080605; }
 .credit a { color: #888; }
 

@@ -245,26 +245,21 @@ for (const [y, list] of byYear) {
   $("ticks").appendChild(t);
 }
 
-// ---- the timeline bar hides below the screen when the mouse is away and slides up near the bottom edge (the credit line stays visible) ----
+// ---- the timeline bar: a small arrow tab on top of it hides it below the screen and pulls it back up (the credit line stays); the choice is remembered ----
 {
-  const foot = document.querySelector("footer"), credit = document.querySelector(".credit"), slider0 = $("slider");
-  const touch = matchMedia("(hover: none)").matches; // no hover on touch screens: keep the bar up
-  let shown = true, timer = 0, over = false, dragging = false;
+  const foot = document.querySelector("footer"), credit = document.querySelector(".credit"), btn = $("foot-toggle");
+  let shown = true; try { shown = localStorage.getItem("wtt-foot") !== "hidden"; } catch {}
   const setFoot = (show) => {
     shown = show; const h = foot.offsetHeight, peek = credit.offsetHeight;
     foot.style.transform = show ? "translateY(0)" : `translateY(${h}px)`;
     document.documentElement.style.setProperty("--fh", (show ? h : peek) + "px");
+    btn.setAttribute("aria-expanded", String(show));
+    btn.setAttribute("aria-label", show ? "Hide the timeline" : "Show the timeline"); btn.title = show ? "Hide the timeline" : "Show the timeline";
+    placeCard(); // an open card keeps clear of the bar
   };
-  const t0 = performance.now(), GRACE = 2500; // after a load / refresh the bar stays up at least 2.5 s
-  const kick = (ms = 1250) => { clearTimeout(timer); ms = Math.max(ms, GRACE - (performance.now() - t0)); if (!touch) timer = setTimeout(() => { if (!over && !dragging && !foot.contains(document.activeElement)) setFoot(false); }, ms); };
-  document.addEventListener("mousemove", (e) => { if (e.clientY > innerHeight - 70) { if (!shown) setFoot(true); kick(); } });
-  foot.addEventListener("mouseenter", () => { over = true; clearTimeout(timer); setFoot(true); });
-  foot.addEventListener("mouseleave", () => { over = false; kick(); });
-  slider0.addEventListener("pointerdown", () => { dragging = true; });
-  addEventListener("pointerup", () => { if (dragging) { dragging = false; kick(); } });
-  foot.addEventListener("focusout", () => kick());
+  btn.onclick = () => { setFoot(!shown); try { localStorage.setItem("wtt-foot", shown ? "shown" : "hidden"); } catch {} };
   addEventListener("resize", () => setFoot(shown));
-  setFoot(true); kick(GRACE);
+  setFoot(shown);
 }
 
 // ---- Dynamics > Characters > Choose characters: every character can be turned off (not shown on the map); all are on by default ----
