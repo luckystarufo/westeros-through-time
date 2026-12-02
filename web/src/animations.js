@@ -56,9 +56,10 @@ export const SceneLayer = L.Layer.extend({
       if (pt.x < -R * 2 || pt.y < -R * 2 || pt.x > size.x + R * 2 || pt.y > size.y + R * 2) continue;
       this._hits.push({ x: pt.x, y: pt.y, rad: Math.max(R * 1.3, LITE ? 30 : 16) /* a finger is a bigger target than a mouse pointer */, scene: s });
       ctx.save(); ctx.translate(pt.x, pt.y);
-      ctx.env = ease(clamp(s.p / 0.08)) * (1 - ease(clamp((s.p - 0.88) / 0.12))); // fade in, fade out
-      if (s.id === this._selected) { ctx.env = 1; glow(ctx, 0, 0, R * 1.5, "#ffe08a", 0.2); ctx.env = ease(clamp(s.p / 0.08)) * (1 - ease(clamp((s.p - 0.88) / 0.12))); }
-      scene(ctx, { R, u, p: s.p, t, seed: hash(s.id), style: s.style });
+      const sp = this.yearNow && s.y1 > s.y0 ? clamp((this.yearNow() - s.y0) / (s.y1 - s.y0)) : s.p; // progress from the current year, read now
+      ctx.env = ease(clamp(sp / 0.08)) * (1 - ease(clamp((sp - 0.88) / 0.12))); // fade in, fade out
+      if (s.id === this._selected) { ctx.env = 1; glow(ctx, 0, 0, R * 1.5, "#ffe08a", 0.2); ctx.env = ease(clamp(sp / 0.08)) * (1 - ease(clamp((sp - 0.88) / 0.12))); }
+      scene(ctx, { R, u, p: sp, t, seed: hash(s.id), style: s.style });
       ctx.restore();
     }
     ctx.globalAlpha = 1;

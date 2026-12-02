@@ -139,6 +139,7 @@ const baseLL = (e) => resolve(e.at ?? e.ll);
 
 map.createPane("scenes").style.zIndex = 640; // animated scenes sit on top of every map layer (places 590, markers 600), under tooltips and popups (650+)
 const scenes = new SceneLayer();
+scenes.yearNow = () => year; // each scene reads the current year itself on every drawn frame, so it stays smooth even when the rest of the page is updated less often
 map.on("zoomend", () => render()); // token spreading depends on the zoom
 
 // ---- events: shown only as animated scenes (see animations.js); no pins ----
@@ -282,6 +283,7 @@ for (const [y, list] of byYear) {
 
 // ---- render ----
 const slider = $("slider");
+let lastChipKey = null;
 const off = new Set(); // characters turned off in Dynamics > Characters > Choose characters: not shown on the map
 
 let year = -8000;
@@ -289,12 +291,8 @@ let pos = 0; // timeline position 0..1, kept as a float (the slider itself only 
 
 function render() {
   $("year").textContent = fmtYear(year);
-  $("now").textContent = "";
-  const chip = (title, color, open, dim = false) => {
-    const c = document.createElement("button");
-    c.className = "chip" + (dim ? " dim" : ""); c.textContent = title; c.style.borderLeft = `4px solid ${color}`;
-    c.onpointerdown = (ev) => { ev.preventDefault(); open(); }; /* on press, not on click: the chips are rebuilt every frame while playing, which swallowed clicks */ $("now").appendChild(c);
-  };
+  const chips = []; // the name chips: collected here, and the buttons are rebuilt only when the list actually changed (rebuilding them every frame loaded phones and swallowed taps)
+  const chip = (title, color, open, dim = false) => chips.push({ title, color, open, dim });
   const showEvents = mode === "events", showChars = mode === "characters";
 
   // group active events that share a spot and fan them out so none hide each other
@@ -311,7 +309,7 @@ function render() {
     const sp = spread.get(e.id);
     if (sp) { const a = (sp[0] / sp[1]) * 2 * Math.PI - Math.PI / 2; ll = [ll[0] + 0.6 * Math.sin(a), ll[1] + 0.6 * Math.cos(a)]; }
     chip(e.title, SRC_COLOR[e.src], () => select(e));
-    sceneLL.set(e.id, ll); sceneList.push({ id: e.id, type: e.type, title: e.title, style: e.style, ll, p: e.end > e.year ? (year - e.year) / (e.end - e.year) : 0.5 }); // progress follows the slider
+    sceneLL.set(e.id, ll); sceneList.push({ id: e.id, type: e.type, title: e.title, style: e.style, ll, y0: e.year, y1: e.end, p: e.end > e.year ? (year - e.year) / (e.end - e.year) : 0.5 }); // progress follows the slider
   }
   scenes.setScenes(sceneList);
   scenes.setSelected(selected?.id);
@@ -339,18 +337,30 @@ function render() {
   for (const t of shown) { const k = `${Math.round(t.ll[0] / spreadDeg)},${Math.round(t.ll[1] / spreadDeg)}`; (clusters.get(k) ?? clusters.set(k, []).get(k)).push(t); }
   for (const g of clusters.values()) g.forEach((t, i) => {
     const a = (i / g.length) * 2 * Math.PI - Math.PI / 2, r = g.length > 1 ? Math.max(30, (g.length * 46) / (2 * Math.PI)) / ppd : 0; // the ring grows with the crowd so tokens (38 px) never overlap
-    t.o.m.setLatLng([t.ll[0] + r * Math.sin(a), t.ll[1] + r * Math.cos(a)]);
+    const la = t.ll[0] + r * Math.sin(a), ln = t.ll[1] + r * Math.cos(a), cur = t.o.m.getLatLng();
+    if (Math.abs(cur.lat - la) > 1e-7 || Math.abs(cur.lng - ln) > 1e-7) t.o.m.setLatLng([la, ln]); // only move a token that actually moved
   });
+  const chipKey = chips.map((c) => c.title + "\u0001" + c.color + (c.dim ? "d" : "")).join("\u0002");
+  if (chipKey !== lastChipKey) {
+    lastChipKey = chipKey; const now = $("now"); now.textContent = "";
+    for (const { title, color, open, dim } of chips) {
+      const c = document.createElement("button");
+      c.className = "chip" + (dim ? " dim" : ""); c.textContent = title; c.style.borderLeft = `4px solid ${color}`;
+      c.onpointerdown = (ev) => { ev.preventDefault(); open(); }; // on press, not on click
+      now.appendChild(c);
+    }
+  }
   placeCard();
   if (selected?.c) updateCharCard();
 }
 
-function setPos(p) {
+function setPos(p, light = false) {
   p = Math.min(1, Math.max(0, p));
   pos = p;
   slider.value = Math.round(p * 1000);
   slider.style.setProperty("--p", p * 100 + "%");
   year = posToYear(p);
+  if (light) { $("year").textContent = fmtYear(year); return; } // playing on a phone: only the slider and the year; the full redraw comes a few times a second
   render();
 }
 slider.addEventListener("input", () => { stop(); setPos(slider.value / 1000); });
@@ -528,7 +538,7 @@ function syncAudio() {
 // Phones only allow sound that starts from a tap: if the browser refused, a tap anywhere on the page starts the song
 for (const type of ["pointerup", "touchend", "click"]) addEventListener(type, () => { if (audioReady && raf && audio.paused) syncAudio(); }, true);
 
-let raf = 0, last = 0, speed = 1, lastFrame = 0; // play speed: x0.5 .. x2 (the Speed dropdown on the bar)
+let raf = 0, last = 0, speed = 1, lastFrame = 0, lastRender = 0; // play speed: x0.5 .. x2 (the Speed dropdown on the bar)
 function markState() {
   play.textContent = raf ? "❚❚" : "▶";
   play.setAttribute("aria-label", raf ? "Pause" : "Play");
@@ -536,16 +546,19 @@ function markState() {
 // the chosen playback speed is remembered between visits (in this browser)
 try { const saved = localStorage.getItem("wtt-speed"); if (saved && [...$("speed").options].some((o) => o.value === saved)) { $("speed").value = saved; speed = +saved; } } catch {}
 $("speed").addEventListener("change", (ev) => { speed = +ev.target.value; if (audioReady) audio.playbackRate = speed; try { localStorage.setItem("wtt-speed", ev.target.value); } catch {} });
-function stop() { cancelAnimationFrame(raf); raf = 0; if (audioReady) audio.pause(); showHint(false); markState(); }
+function stop() { const was = raf; cancelAnimationFrame(raf); raf = 0; if (audioReady) audio.pause(); showHint(false); markState(); if (was && LITE) render(); /* catch up after a throttled frame */ }
 function tick(ts) {
   if (LITE && ts - lastFrame < 33) { raf = requestAnimationFrame(tick); return; } // light mode: about 30 updates a second is plenty
   lastFrame = ts;
   const p = pos + (((ts - last) / 1000) * speed) / runSeconds; last = ts;
-  setPos(p);
+  const full = !LITE || ts - lastRender >= 80 || p >= 1; // light mode: the heavy redraw (tokens, name chips) about 12 times a second, the slider and the scenes every frame
+  if (full) lastRender = ts;
+  setPos(p, !full);
   if (p >= 1) return stop();
   raf = requestAnimationFrame(tick);
 }
 function start() {
+  if (selected) closeCards(); // playing again: the open card goes away
   if (pos >= 1) setPos(0); // at the end: wrap around
   last = performance.now();
   raf = requestAnimationFrame(tick);
