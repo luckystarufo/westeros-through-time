@@ -187,7 +187,10 @@ main::after { content: ""; position: absolute; inset: 0; pointer-events: none; z
 .scene-canvas { position: absolute; left: 0; top: 0; }
 
 @media (max-width: 700px) {
-  #card, #char-card { top: auto; bottom: var(--fh, 0px); left: 0; right: 0; width: auto; border-radius: 14px 14px 0 0; max-height: 55%; overflow: auto; }
+  #card, #char-card { top: auto; bottom: var(--fh, 0px); left: 0; right: 0; width: auto; border-radius: 14px 14px 0 0; max-height: 46%; overflow: auto; overscroll-behavior: contain; }
+  /* the close button stays at the top of the card while its content scrolls (it used to scroll out of sight) */
+  #card-close, #char-close { position: sticky; top: 6px; float: right; z-index: 7; width: 40px; height: 40px; margin: -8px -8px 0 8px; padding: 0; line-height: 1;
+    display: grid; place-items: center; background: var(--panel); border: 1px solid #4a3f32; border-radius: 50%; color: var(--ink); font-size: 1.7rem; }
 }
 
 /* the timeline bar hides below the screen when the mouse is away, and slides up when it nears the bottom (like the Mac dock); the credit line stays */
