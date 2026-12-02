@@ -1,0 +1,38 @@
+{
+  "id": "mountain-viper",
+  "title": "Trial by combat: the Mountain and the Viper",
+  "type": "duel",
+  "style": "ring",
+  "src": "got",
+  "year": 300.3,
+  "end": 300.4,
+  "place": "King's Landing",
+  "at": "King's Landing",
+  "summary": "A giant in plate fights a quick spearman before the court, with a prince's life and a lord's honour at stake.",
+  "video": {
+    "label": "Oberyn Martell vs The Mountain trial by ",
+    "search": "Game of Thrones Oberyn Martell vs The Mountain trial by combat scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "oberyn_martell",
+      "role": "Is killed in the ring"
+    },
+    {
+      "id": "tyrion_lannister",
+      "role": "Fights for his life by proxy"
+    },
+    {
+      "id": "cersei_lannister",
+      "role": "Watches the fight"
+    },
+    {
+      "id": "tywin_lannister",
+      "role": "Watches the fight"
+    }
+  ],
+  "youtube": {
+    "id": "ocnSmpOvSkQ"
+  }
+}

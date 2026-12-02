@@ -1,0 +1,15 @@
+{
+  "id": "otto_hightower",
+  "name": "Otto Hightower",
+  "house": "House Hightower · Hand of the King",
+  "color": "#2f7a4f",
+  "src": "hotd",
+  "bio": "A calculating Hand of the King, who plans around his daughter's son's claim.",
+  "video": {
+    "label": "Otto Hightower",
+    "search": "House of the Dragon Otto Hightower Hand of the King"
+  },
+  "dies": 130.55,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Otto_Hightower"
+}

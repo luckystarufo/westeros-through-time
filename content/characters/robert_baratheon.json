@@ -1,0 +1,15 @@
+{
+  "id": "robert_baratheon",
+  "name": "Robert Baratheon",
+  "house": "House Baratheon · King",
+  "color": "#d9a63a",
+  "src": "got",
+  "bio": "A rebel who wins a throne with a war hammer and then hates having to rule from it.",
+  "video": {
+    "label": "Robert Baratheon",
+    "search": "Game of Thrones Robert Baratheon king journey"
+  },
+  "dies": 298.5,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Robert_Baratheon"
+}

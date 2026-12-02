@@ -1,0 +1,31 @@
+{
+  "id": "tyrion-varys-to-volantis",
+  "title": "Tyrion and Varys travel to Volantis",
+  "type": "voyage",
+  "style": "trip",
+  "src": "got",
+  "year": 301.4,
+  "end": 301.45,
+  "place": "Pentos → Volantis",
+  "ll": [-2.29, 37.383],
+  "journey": {
+    "from": "Pentos",
+    "to": "Volantis"
+  },
+  "characters": [
+    {
+      "id": "tyrion_lannister",
+      "role": "Travels east with the spymaster"
+    },
+    {
+      "id": "varys",
+      "role": "Takes him to meet the queen"
+    }
+  ],
+  "summary": "A spymaster takes a drunk dwarf across the continent to a great port city, to put him to use.",
+  "video": {
+    "label": "Tyrion and Varys travel to Volantis",
+    "search": "Game of Thrones Tyrion Varys Pentos Volantis journey season 5"
+  },
+  "verified": false
+}

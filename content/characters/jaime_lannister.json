@@ -1,0 +1,15 @@
+{
+  "id": "jaime_lannister",
+  "name": "Jaime Lannister",
+  "house": "House Lannister · Kingsguard",
+  "color": "#e0b84a",
+  "src": "got",
+  "bio": "A golden knight who kills a king and is hated for it, then spends years learning who he really is.",
+  "video": {
+    "label": "Jaime Lannister",
+    "search": "Game of Thrones Jaime Lannister journey Kingsguard Brienne"
+  },
+  "dies": 304.85,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Jaime_Lannister"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "viserys-crowned",
+  "title": "Viserys is crowned with molten gold",
+  "type": "assassination",
+  "style": "public",
+  "src": "got",
+  "year": 298.5,
+  "end": 298.6,
+  "place": "Vaes Dothrak",
+  "at": "Vaes Dothrak",
+  "summary": "After too many threats, the would-be king gets the crown he demanded, in front of the whole horde, made from molten gold.",
+  "video": {
+    "label": "Viserys golden crown Khal Drogo",
+    "search": "Game of Thrones Viserys golden crown Khal Drogo scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "daenerys_targaryen",
+      "role": "Watches her brother's end"
+    }
+  ],
+  "youtube": {
+    "id": "LZS5mozd_9A"
+  }
+}

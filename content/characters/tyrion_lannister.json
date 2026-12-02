@@ -1,0 +1,14 @@
+{
+  "id": "tyrion_lannister",
+  "name": "Tyrion Lannister",
+  "house": "House Lannister · Hand of the Queen",
+  "color": "#d4a55a",
+  "src": "got",
+  "bio": "The clever, unloved youngest Lannister, who survives on wit and wine and serves three rulers.",
+  "video": {
+    "label": "Tyrion Lannister",
+    "search": "Game of Thrones Tyrion Lannister journey Hand of the King Daenerys"
+  },
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Tyrion_Lannister"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "trident",
+  "title": "The Battle of the Trident",
+  "type": "battle",
+  "style": "trident",
+  "src": "lore",
+  "year": 283.0,
+  "end": 283.1,
+  "place": "The Trident",
+  "ll": [7.0, 16.0],
+  "summary": "Two princes fight in a river ford, and the winner's hammer decides the war.",
+  "video": {
+    "label": "Battle of the Trident Robert Rhaegar",
+    "search": "Game of Thrones Battle of the Trident Robert Rhaegar scene"
+  },
+  "verified": false,
+  "major": true,
+  "short": "Trident",
+  "characters": [
+    {
+      "id": "robert_baratheon",
+      "role": "Kills Rhaegar"
+    },
+    {
+      "id": "rhaegar_targaryen",
+      "role": "Is killed"
+    }
+  ]
+}

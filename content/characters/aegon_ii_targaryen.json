@@ -1,0 +1,14 @@
+{
+  "id": "aegon_ii_targaryen",
+  "name": "Aegon II Targaryen",
+  "house": "House Targaryen · King",
+  "color": "#4aa05a",
+  "src": "hotd",
+  "bio": "A prince who didn't want the crown, and is crowned anyway.",
+  "video": {
+    "label": "Aegon II Targaryen",
+    "search": "House of the Dragon Aegon II Targaryen Sunfyre crowned"
+  },
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Aegon_II_Targaryen"
+}

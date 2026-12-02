@@ -1,0 +1,15 @@
+{
+  "id": "gerold_hightower",
+  "name": "Gerold Hightower",
+  "house": "Kingsguard · Lord Commander",
+  "color": "#e0e0d8",
+  "src": "lore",
+  "bio": "The white bull: a Lord Commander of the Kingsguard.",
+  "video": {
+    "label": "Gerold Hightower",
+    "search": "Game of Thrones Gerold Hightower White Bull"
+  },
+  "dies": 283.45,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Gerold_Hightower"
+}

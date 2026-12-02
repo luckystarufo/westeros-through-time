@@ -1,0 +1,15 @@
+{
+  "id": "oberyn_martell",
+  "name": "Oberyn Martell",
+  "house": "House Martell · the Red Viper",
+  "color": "#c8503a",
+  "src": "got",
+  "bio": "A prince of Dorne, who has come to the capital with a score to settle.",
+  "video": {
+    "label": "Oberyn Martell",
+    "search": "Game of Thrones Oberyn Martell Red Viper journey"
+  },
+  "dies": 300.35,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Oberyn_Martell"
+}

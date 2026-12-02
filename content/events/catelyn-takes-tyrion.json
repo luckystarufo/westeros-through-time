@@ -1,0 +1,31 @@
+{
+  "id": "catelyn-takes-tyrion",
+  "title": "Catelyn takes Tyrion to the Eyrie",
+  "type": "voyage",
+  "style": "trip",
+  "src": "got",
+  "year": 298.3,
+  "end": 298.4,
+  "place": "Crossroads Inn → The Eyrie",
+  "ll": [11.015, 18.642],
+  "journey": {
+    "from": "Crossroads Inn",
+    "to": "The Eyrie"
+  },
+  "characters": [
+    {
+      "id": "catelyn_stark",
+      "role": "Takes her prisoner to the Vale"
+    },
+    {
+      "id": "tyrion_lannister",
+      "role": "Is taken prisoner"
+    }
+  ],
+  "summary": "At a roadside inn in the Riverlands, a mother recognises a dwarf and has him seized, then takes him to her sister's castle in the Vale.",
+  "video": {
+    "label": "Catelyn takes Tyrion to the Eyrie",
+    "search": "Game of Thrones Catelyn arrests Tyrion inn Eyrie"
+  },
+  "verified": false
+}

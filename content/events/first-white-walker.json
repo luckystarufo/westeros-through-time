@@ -1,0 +1,32 @@
+{
+  "id": "first-white-walker",
+  "title": "The Children make the first White Walker",
+  "type": "ritual",
+  "style": "weirwood",
+  "src": "lore",
+  "year": -8000.0,
+  "end": -7999.9,
+  "place": "Isle of Faces",
+  "ll": [8.9, 16.4],
+  "summary": "In a vision, small forest people pin a captive man to a tree and push a dragonglass blade into his chest.",
+  "video": {
+    "label": "Children of the Forest create first Whit",
+    "search": "Game of Thrones Children of the Forest create first White Walker vision scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "leaf",
+      "role": "Helps make the first walker"
+    },
+    {
+      "id": "night_king",
+      "role": "Is turned into the first White Walker"
+    }
+  ],
+  "youtube": {
+    "id": "BUEsNJ1K6DE",
+    "start": 7,
+    "end": 25
+  }
+}

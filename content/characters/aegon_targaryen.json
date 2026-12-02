@@ -1,0 +1,15 @@
+{
+  "id": "aegon_targaryen",
+  "name": "Aegon Targaryen",
+  "house": "House Targaryen · the Conqueror",
+  "color": "#d6453d",
+  "src": "lore",
+  "bio": "The conqueror who united six of the seven kingdoms under one throne, flying his dragon Balerion.",
+  "video": {
+    "label": "Aegon Targaryen",
+    "search": "Game of Thrones Aegon the Conqueror Balerion"
+  },
+  "fly": true,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Aegon_I_Targaryen"
+}

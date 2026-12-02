@@ -1,0 +1,16 @@
+{
+  "id": "drogon",
+  "name": "Drogon",
+  "house": "Dragon · Daenerys's mount",
+  "color": "#2a2a2a",
+  "src": "got",
+  "bio": "The largest and wildest of Daenerys's three dragons.",
+  "video": {
+    "label": "Drogon",
+    "search": "Game of Thrones Drogon dragon scenes"
+  },
+  "fly": true,
+  "verified": false,
+  "kind": "dragon",
+  "wiki": "https://gameofthrones.fandom.com/wiki/Drogon"
+}

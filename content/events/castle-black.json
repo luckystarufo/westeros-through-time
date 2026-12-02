@@ -1,0 +1,34 @@
+{
+  "id": "castle-black",
+  "title": "The Battle of Castle Black",
+  "type": "siege",
+  "style": "castleblack",
+  "src": "got",
+  "year": 300.5,
+  "end": 300.6,
+  "place": "Castle Black",
+  "at": "Castle Black",
+  "summary": "A few hundred black-cloaked guards defend the great ice wall against a huge host of wildlings and giants.",
+  "video": {
+    "label": "Battle of Castle Black Jon Snow wildling",
+    "search": "Game of Thrones Battle of Castle Black Jon Snow wildlings scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "jon_snow",
+      "role": "Commands the defence"
+    },
+    {
+      "id": "samwell_tarly",
+      "role": "Defends the castle"
+    },
+    {
+      "id": "tormund_giantsbane",
+      "role": "Leads the free folk"
+    }
+  ],
+  "youtube": {
+    "id": "Qp8yR96OApI"
+  }
+}

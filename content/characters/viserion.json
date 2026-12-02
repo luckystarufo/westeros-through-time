@@ -1,0 +1,17 @@
+{
+  "id": "viserion",
+  "name": "Viserion",
+  "house": "Dragon · Daenerys's mount",
+  "color": "#d8c890",
+  "src": "got",
+  "bio": "The cream-and-gold dragon, taken by the Night King and returned as something else.",
+  "video": {
+    "label": "Viserion",
+    "search": "Game of Thrones Viserion ice dragon scenes"
+  },
+  "fly": true,
+  "deaths": [[304.05, 304.1], [304.58, 400.0]],
+  "verified": false,
+  "kind": "dragon",
+  "wiki": "https://gameofthrones.fandom.com/wiki/Viserion"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "brienne_of_tarth",
+  "name": "Brienne of Tarth",
+  "house": "House Tarth · Kingsguard",
+  "color": "#6a8aa8",
+  "src": "got",
+  "bio": "A tall, plain knight who keeps her oaths in a world that does not.",
+  "video": {
+    "label": "Brienne of Tarth",
+    "search": "Game of Thrones Brienne of Tarth journey oath Jaime Sansa"
+  },
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Brienne_of_Tarth"
+}

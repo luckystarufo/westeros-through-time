@@ -1,0 +1,35 @@
+{
+  "id": "lucerys-killed",
+  "title": "Lucerys is killed by Aemond",
+  "type": "dragon_duel",
+  "style": "storm",
+  "src": "hotd",
+  "year": 129.2,
+  "end": 129.3,
+  "place": "Storm's End",
+  "at": "Storm's End",
+  "summary": "Over a stormy sea, a boy's small dragon is cornered by the biggest dragon alive, and bitten.",
+  "video": {
+    "label": "Lucerys Arrax Aemond Vhagar Storm's End",
+    "search": "House of the Dragon Lucerys Arrax Aemond Vhagar Storm's End scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "lucerys_velaryon",
+      "role": "Is killed over the sea"
+    },
+    {
+      "id": "aemond_targaryen",
+      "role": "Kills his nephew"
+    },
+    {
+      "id": "vhagar",
+      "role": "Bites the small dragon"
+    }
+  ],
+  "youtube": {
+    "id": "gYGp5BQ69UM",
+    "end": 236
+  }
+}

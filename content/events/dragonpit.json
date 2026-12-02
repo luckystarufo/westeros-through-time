@@ -1,0 +1,27 @@
+{
+  "id": "dragonpit",
+  "title": "The Storming of the Dragonpit",
+  "type": "battle",
+  "style": "dragonpit",
+  "src": "hotd",
+  "year": 130.9,
+  "end": 131.0,
+  "place": "King's Landing",
+  "at": "King's Landing",
+  "summary": "Book only (not in the show). A crowd storms the great stone arena where the dragons are kept, and the keepers fight back.",
+  "video": {
+    "label": "Storming of the Dragonpit",
+    "search": "House of the Dragon Storming of the Dragonpit scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "rhaenyra_targaryen",
+      "role": "Is in the city"
+    },
+    {
+      "id": "syrax",
+      "role": "Is in the pit"
+    }
+  ]
+}

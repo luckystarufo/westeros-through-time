@@ -1,0 +1,17 @@
+{
+  "id": "meleys",
+  "name": "Meleys",
+  "house": "Dragon · Rhaenys's mount",
+  "color": "#b8352a",
+  "src": "hotd",
+  "bio": "The Red Queen: a quick, bright red dragon.",
+  "video": {
+    "label": "Meleys",
+    "search": "House of the Dragon Meleys dragon scenes"
+  },
+  "fly": true,
+  "dies": 129.9,
+  "verified": false,
+  "kind": "dragon",
+  "wiki": "https://gameofthrones.fandom.com/wiki/Meleys"
+}

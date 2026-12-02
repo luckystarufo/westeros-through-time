@@ -1,0 +1,14 @@
+{
+  "id": "corlys_velaryon",
+  "name": "Corlys Velaryon",
+  "house": "House Velaryon · the Sea Snake",
+  "color": "#4a8aa8",
+  "src": "hotd",
+  "bio": "The greatest sailor of the age, whose ambition is bigger than his sea.",
+  "video": {
+    "label": "Corlys Velaryon",
+    "search": "House of the Dragon Corlys Velaryon Sea Snake"
+  },
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Corlys_Velaryon"
+}

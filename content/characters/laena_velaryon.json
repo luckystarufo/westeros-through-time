@@ -1,0 +1,15 @@
+{
+  "id": "laena_velaryon",
+  "name": "Laena Velaryon",
+  "house": "House Velaryon · Princess",
+  "color": "#5ab0b8",
+  "src": "hotd",
+  "bio": "A fearless princess who flew the oldest dragon alive.",
+  "video": {
+    "label": "Laena Velaryon",
+    "search": "House of the Dragon Laena Velaryon Vhagar"
+  },
+  "dies": 120.5,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Laena_Velaryon"
+}

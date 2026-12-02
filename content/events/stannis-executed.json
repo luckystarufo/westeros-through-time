@@ -1,0 +1,30 @@
+{
+  "id": "stannis-executed",
+  "title": "Brienne executes Stannis",
+  "type": "assassination",
+  "style": "public",
+  "src": "got",
+  "year": 301.9,
+  "end": 302.0,
+  "place": "Near Winterfell",
+  "ll": [24.4, 16.0],
+  "summary": "After a lost battle, a king kneels and is beheaded by the woman he once had a quarrel with.",
+  "video": {
+    "label": "Brienne kills Stannis",
+    "search": "Game of Thrones Brienne kills Stannis scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "brienne_of_tarth",
+      "role": "Executes him"
+    },
+    {
+      "id": "stannis_baratheon",
+      "role": "Is beheaded"
+    }
+  ],
+  "youtube": {
+    "id": "9ab2p39LN8Q"
+  }
+}

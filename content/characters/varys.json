@@ -1,0 +1,15 @@
+{
+  "id": "varys",
+  "name": "Varys",
+  "house": "Master of Whisperers",
+  "color": "#a78fbf",
+  "src": "got",
+  "bio": "The Spider: a quiet man with a network of informants and a loyalty to the realm rather than any king.",
+  "video": {
+    "label": "Varys",
+    "search": "Game of Thrones Varys journey Master of Whisperers"
+  },
+  "dies": 304.75,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Varys"
+}

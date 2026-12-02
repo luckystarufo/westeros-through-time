@@ -1,0 +1,15 @@
+{
+  "id": "jon_snow",
+  "name": "Jon Snow",
+  "house": "Night's Watch · Lord Commander",
+  "color": "#cfcfcf",
+  "src": "got",
+  "bio": "Raised at Winterfell as a bastard, he joins the Night's Watch and rises to Lord Commander, guarding the realm from what lies beyond the Wall.",
+  "video": {
+    "label": "Jon Snow",
+    "search": "Game of Thrones Jon Snow journey Castle Black Hardhome Winterfell"
+  },
+  "deaths": [[302.15, 302.3]],
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Jon_Snow"
+}

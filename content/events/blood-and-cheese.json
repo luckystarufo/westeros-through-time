@@ -1,0 +1,30 @@
+{
+  "id": "blood-and-cheese",
+  "title": "Blood and Cheese",
+  "type": "assassination",
+  "style": "stab",
+  "src": "hotd",
+  "year": 129.5,
+  "end": 129.6,
+  "place": "King's Landing",
+  "at": "King's Landing",
+  "summary": "Two hired men sneak into the Red Keep and kill a young prince as revenge.",
+  "video": {
+    "label": "Blood and Cheese Jaehaerys",
+    "search": "House of the Dragon Blood and Cheese Jaehaerys scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "helaena_targaryen",
+      "role": "Is forced to choose"
+    },
+    {
+      "id": "mysaria",
+      "role": "Sets up the killers"
+    }
+  ],
+  "youtube": {
+    "id": "GfcVlqrl6sc"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "kings-landing-burns",
+  "title": "King's Landing burns",
+  "type": "dragonfire",
+  "style": "city",
+  "src": "got",
+  "year": 304.8,
+  "end": 304.9,
+  "place": "King's Landing",
+  "at": "King's Landing",
+  "summary": "Even after the city's bells ring surrender, the last dragon destroys the capital and its people.",
+  "video": {
+    "label": "Daenerys burns King's Landing",
+    "search": "Game of Thrones Daenerys burns King's Landing scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "daenerys_targaryen",
+      "role": "Burns the city"
+    },
+    {
+      "id": "drogon",
+      "role": "Burns the city"
+    },
+    {
+      "id": "cersei_lannister",
+      "role": "Dies in the Red Keep"
+    },
+    {
+      "id": "jaime_lannister",
+      "role": "Dies with his sister"
+    },
+    {
+      "id": "tyrion_lannister",
+      "role": "Lets Jaime go"
+    },
+    {
+      "id": "sandor_clegane",
+      "role": "Fights his brother"
+    },
+    {
+      "id": "arya_stark",
+      "role": "Escapes the burning city"
+    },
+    {
+      "id": "euron_greyjoy",
+      "role": "Dies fighting Jaime"
+    },
+    {
+      "id": "jon_snow",
+      "role": "Fights in the streets"
+    }
+  ],
+  "youtube": {
+    "id": "VGeQ4G9Xj7w"
+  }
+}

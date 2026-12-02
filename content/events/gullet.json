@@ -1,0 +1,41 @@
+{
+  "id": "gullet",
+  "title": "The Battle of the Gullet",
+  "type": "naval",
+  "style": "gullet",
+  "src": "hotd",
+  "year": 130.3,
+  "end": 130.4,
+  "place": "The Gullet",
+  "ll": [
+    3.5,
+    27.0
+  ],
+  "summary": "Three fleets and three dragons fight in a narrow sea, and a young prince is killed.",
+  "video": {
+    "label": "Battle of the Gullet Jace Corlys Vaemond",
+    "search": "House of the Dragon Battle of the Gullet Jace Corlys Vaemond scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "jacaerys_velaryon",
+      "role": "Is killed"
+    },
+    {
+      "id": "corlys_velaryon",
+      "role": "Commands the fleet"
+    },
+    {
+      "id": "aemond_targaryen",
+      "role": "Strikes with his dragon"
+    },
+    {
+      "id": "vhagar",
+      "role": "Strikes the fleet"
+    }
+  ],
+  "youtube": {
+    "id": "qEpAV-5pr_Y"
+  }
+}

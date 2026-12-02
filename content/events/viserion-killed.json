@@ -1,0 +1,57 @@
+{
+  "id": "viserion-killed",
+  "title": "Viserion is killed",
+  "type": "undead",
+  "style": "lake",
+  "src": "got",
+  "year": 304.0,
+  "end": 304.1,
+  "place": "Beyond the Wall (frozen lake)",
+  "ll": [
+    40.5,
+    21.0
+  ],
+  "summary": "A rescue party is trapped on a frozen lake by the dead. A dragon arrives, and a spear from the Night King brings one down.",
+  "video": {
+    "label": "Viserion killed Night King spear frozen ",
+    "search": "Game of Thrones Viserion killed Night King spear frozen lake scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "jon_snow",
+      "role": "Leads the rescue"
+    },
+    {
+      "id": "daenerys_targaryen",
+      "role": "Arrives on dragonback"
+    },
+    {
+      "id": "viserion",
+      "role": "Is struck down"
+    },
+    {
+      "id": "drogon",
+      "role": "Comes to the rescue"
+    },
+    {
+      "id": "rhaegal",
+      "role": "Comes to the rescue"
+    },
+    {
+      "id": "tormund_giantsbane",
+      "role": "Fights on the ice"
+    },
+    {
+      "id": "sandor_clegane",
+      "role": "Fights on the ice"
+    },
+    {
+      "id": "night_king",
+      "role": "Kills Viserion with an ice spear"
+    }
+  ],
+  "youtube": {
+    "id": "WILTYa-fJms"
+  }
+}

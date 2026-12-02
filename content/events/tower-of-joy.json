@@ -1,0 +1,42 @@
+{
+  "id": "tower-of-joy",
+  "title": "The Tower of Joy",
+  "type": "duel",
+  "style": "tower",
+  "src": "lore",
+  "year": 283.4,
+  "end": 283.5,
+  "place": "Tower of Joy",
+  "at": "Tower of Joy",
+  "summary": "Seven men reach a tower in the desert, and only two of them are left to open the door.",
+  "video": {
+    "label": "Tower of Joy fight Ned Stark Arthur Dayn",
+    "search": "Game of Thrones Tower of Joy fight Ned Stark Arthur Dayne scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "eddard_stark",
+      "role": "Finds his sister"
+    },
+    {
+      "id": "arthur_dayne",
+      "role": "Is killed"
+    },
+    {
+      "id": "gerold_hightower",
+      "role": "Is killed"
+    },
+    {
+      "id": "howland_reed",
+      "role": "Saves Ned"
+    },
+    {
+      "id": "lyanna_stark",
+      "role": "Dies"
+    }
+  ],
+  "youtube": {
+    "id": "nmzdZjIFZzc"
+  }
+}

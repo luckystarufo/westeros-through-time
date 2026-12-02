@@ -1,0 +1,40 @@
+{
+  "id": "jon-revived",
+  "title": "Jon is brought back to life",
+  "type": "ritual",
+  "style": "revive",
+  "src": "got",
+  "year": 302.3,
+  "end": 302.4,
+  "place": "Castle Black",
+  "at": "Castle Black",
+  "summary": "A priestess washes the body and speaks over it through the night. At dawn, the dead man gasps and wakes.",
+  "video": {
+    "label": "Melisandre resurrects Jon Snow",
+    "search": "Game of Thrones Melisandre resurrects Jon Snow scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "melisandre",
+      "role": "Brings him back"
+    },
+    {
+      "id": "jon_snow",
+      "role": "Wakes up"
+    },
+    {
+      "id": "davos_seaworth",
+      "role": "Watches the ritual"
+    },
+    {
+      "id": "tormund_giantsbane",
+      "role": "Waits in the room"
+    }
+  ],
+  "youtube": {
+    "id": "LLwWSRp1LTs",
+    "start": 4,
+    "end": 180
+  }
+}

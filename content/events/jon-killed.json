@@ -1,0 +1,34 @@
+{
+  "id": "jon-killed",
+  "title": "The Night's Watch turns on Jon",
+  "type": "assassination",
+  "style": "stab",
+  "src": "got",
+  "year": 302.1,
+  "end": 302.2,
+  "place": "Castle Black",
+  "at": "Castle Black",
+  "summary": "One by one, his own men stab the Lord Commander in the courtyard of the castle.",
+  "video": {
+    "label": "Jon Snow stabbed Night's Watch mutiny",
+    "search": "Game of Thrones Jon Snow stabbed Night's Watch mutiny scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "jon_snow",
+      "role": "Is stabbed by his own men"
+    },
+    {
+      "id": "davos_seaworth",
+      "role": "Finds him dead"
+    },
+    {
+      "id": "melisandre",
+      "role": "Retreats into the castle"
+    }
+  ],
+  "youtube": {
+    "id": "kg-2dAxNQ8g"
+  }
+}

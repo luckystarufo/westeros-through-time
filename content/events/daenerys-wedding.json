@@ -1,0 +1,26 @@
+{
+  "id": "daenerys-wedding",
+  "title": "Daenerys is married to Khal Drogo",
+  "type": "ceremony",
+  "style": "wedding",
+  "src": "got",
+  "year": 298.0,
+  "end": 298.1,
+  "place": "Pentos",
+  "at": "Pentos",
+  "summary": "A young princess is given in marriage to a warlord of the horse tribes. Wedding gifts include three petrified dragon eggs.",
+  "video": {
+    "label": "Daenerys Khal Drogo wedding",
+    "search": "Game of Thrones Daenerys Khal Drogo wedding scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "daenerys_targaryen",
+      "role": "Is given in marriage"
+    }
+  ],
+  "youtube": {
+    "id": "B9aZF_tbTG8"
+  }
+}

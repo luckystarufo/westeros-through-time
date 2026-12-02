@@ -1,0 +1,23 @@
+{
+  "id": "burning-of-harrenhal",
+  "title": "The Burning of Harrenhal",
+  "type": "dragonfire",
+  "style": "city",
+  "src": "lore",
+  "year": 2.0,
+  "end": 2.1,
+  "place": "Harrenhal",
+  "at": "Harrenhal",
+  "summary": "A towering fortress is burned from above, its stone melting around the lord inside.",
+  "video": {
+    "label": "Harrenhal burning Balerion",
+    "search": "Game of Thrones Harrenhal burning Balerion scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "aegon_targaryen",
+      "role": "Burns the fortress"
+    }
+  ]
+}

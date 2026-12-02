@@ -1,0 +1,16 @@
+{
+  "id": "syrax",
+  "name": "Syrax",
+  "house": "Dragon · Rhaenyra's mount",
+  "color": "#d8c070",
+  "src": "hotd",
+  "bio": "A yellow dragon, Rhaenyra's partner for life.",
+  "video": {
+    "label": "Syrax",
+    "search": "House of the Dragon Syrax dragon scenes"
+  },
+  "fly": true,
+  "verified": false,
+  "kind": "dragon",
+  "wiki": "https://gameofthrones.fandom.com/wiki/Syrax"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "theon_greyjoy",
+  "name": "Theon Greyjoy",
+  "house": "House Greyjoy · Prince of Winterfell",
+  "color": "#6a8a9a",
+  "src": "got",
+  "bio": "A Stark ward who tries to prove himself to his father and betrays the only family he has known.",
+  "video": {
+    "label": "Theon Greyjoy",
+    "search": "Game of Thrones Theon Greyjoy journey Winterfell Reek"
+  },
+  "dies": 304.55,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Theon_Greyjoy"
+}

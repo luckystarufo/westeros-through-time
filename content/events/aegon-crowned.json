@@ -1,0 +1,60 @@
+{
+  "id": "aegon-crowned",
+  "title": "Viserys dies; Aegon II is crowned",
+  "type": "ceremony",
+  "style": "court",
+  "src": "hotd",
+  "year": 129.0,
+  "end": 129.1,
+  "place": "King's Landing",
+  "at": "King's Landing",
+  "summary": "With the old king dead, a faction crowns the wrong heir, and a dragon crashes through the doors in the middle of it.",
+  "video": {
+    "label": "Aegon II coronation Rhaenys Meleys",
+    "search": "House of the Dragon Aegon II coronation Rhaenys Meleys scene"
+  },
+  "verified": false,
+  "major": true,
+  "short": "Dance begins",
+  "characters": [
+    {
+      "id": "aegon_ii_targaryen",
+      "role": "Is crowned"
+    },
+    {
+      "id": "alicent_hightower",
+      "role": "Seats her son"
+    },
+    {
+      "id": "otto_hightower",
+      "role": "Plans the crowning"
+    },
+    {
+      "id": "viserys_i_targaryen",
+      "role": "Dies"
+    },
+    {
+      "id": "rhaenys_targaryen",
+      "role": "Storms in on her dragon"
+    },
+    {
+      "id": "meleys",
+      "role": "Lands in the pit"
+    },
+    {
+      "id": "aemond_targaryen",
+      "role": "Stands by his brother"
+    },
+    {
+      "id": "criston_cole",
+      "role": "Crowns the king"
+    },
+    {
+      "id": "helaena_targaryen",
+      "role": "Watches the crowning"
+    }
+  ],
+  "youtube": {
+    "id": "natHoL_ZkKE"
+  }
+}

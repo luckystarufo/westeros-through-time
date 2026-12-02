@@ -1,0 +1,27 @@
+{
+  "id": "tyrion-taken-to-meereen",
+  "title": "Tyrion is taken to Meereen",
+  "type": "voyage",
+  "style": "trip",
+  "src": "got",
+  "year": 301.45,
+  "end": 301.5,
+  "place": "Volantis → Meereen",
+  "ll": [-9.412, 55.384],
+  "journey": {
+    "from": "Volantis",
+    "to": "Meereen"
+  },
+  "characters": [
+    {
+      "id": "tyrion_lannister",
+      "role": "Is taken east to the queen"
+    }
+  ],
+  "summary": "In the port city, a knight grabs the dwarf and takes him across the continent to the queen he serves.",
+  "video": {
+    "label": "Tyrion is taken to Meereen",
+    "search": "Game of Thrones Jorah Mormont captures Tyrion Volantis Meereen"
+  },
+  "verified": false
+}

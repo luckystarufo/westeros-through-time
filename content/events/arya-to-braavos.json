@@ -1,0 +1,27 @@
+{
+  "id": "arya-to-braavos",
+  "title": "Arya sails to Braavos",
+  "type": "voyage",
+  "style": "trip",
+  "src": "got",
+  "year": 300.4,
+  "end": 300.5,
+  "place": "Saltpans → Braavos",
+  "ll": [12.671, 25.078],
+  "journey": {
+    "from": "Saltpans",
+    "to": "Braavos"
+  },
+  "characters": [
+    {
+      "id": "arya_stark",
+      "role": "Crosses the sea to the free city"
+    }
+  ],
+  "summary": "With nobody left to protect her, a girl buys passage on a ship at a small port and crosses the narrow sea to the city of canals.",
+  "video": {
+    "label": "Arya sails to Braavos",
+    "search": "Game of Thrones Arya Stark arrives Braavos"
+  },
+  "verified": false
+}

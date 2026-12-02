@@ -1,0 +1,30 @@
+{
+  "id": "daznaks-pit",
+  "title": "Daznak's Pit: Drogon saves Daenerys",
+  "type": "dragonfire",
+  "style": "target",
+  "src": "got",
+  "year": 301.8,
+  "end": 301.9,
+  "place": "Meereen",
+  "at": "Meereen",
+  "summary": "A fighting pit is attacked by masked killers. A dragon drops out of the sky and carries the queen away.",
+  "video": {
+    "label": "Daznak's Pit Drogon saves Daenerys",
+    "search": "Game of Thrones Daznak's Pit Drogon saves Daenerys scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "daenerys_targaryen",
+      "role": "Is saved by her dragon"
+    },
+    {
+      "id": "drogon",
+      "role": "Carries her away"
+    }
+  ],
+  "youtube": {
+    "id": "0Cw0pcan8Wc"
+  }
+}

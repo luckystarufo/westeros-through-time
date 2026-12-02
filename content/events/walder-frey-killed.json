@@ -1,0 +1,26 @@
+{
+  "id": "walder-frey-killed",
+  "title": "Arya kills Walder Frey",
+  "type": "assassination",
+  "style": "stab",
+  "src": "got",
+  "year": 303.0,
+  "end": 303.1,
+  "place": "The Twins",
+  "at": "The Twins",
+  "summary": "A girl in disguise serves the old lord a pie of his sons' flesh, and then cuts his throat.",
+  "video": {
+    "label": "Arya kills Walder Frey",
+    "search": "Game of Thrones Arya kills Walder Frey scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "arya_stark",
+      "role": "Kills Walder Frey"
+    }
+  ],
+  "youtube": {
+    "id": "PQd2G0mNBik"
+  }
+}

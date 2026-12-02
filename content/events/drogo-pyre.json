@@ -1,0 +1,38 @@
+{
+  "id": "drogo-pyre",
+  "title": "Drogo's pyre: the dragons hatch",
+  "type": "ritual",
+  "style": "pyre",
+  "src": "got",
+  "year": 299.0,
+  "end": 299.1,
+  "place": "Dothraki Sea",
+  "at": "The Dothraki Sea",
+  "summary": "A funeral pyre is lit for a fallen warlord, and his widow walks into the flames with three dragon eggs. At dawn, she steps out unburned, with three living dragons.",
+  "video": {
+    "label": "Daenerys Drogo funeral pyre dragons hatc",
+    "search": "Game of Thrones Daenerys Drogo funeral pyre dragons hatch scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "daenerys_targaryen",
+      "role": "Walks into the flames"
+    },
+    {
+      "id": "drogon",
+      "role": "Hatches from the ashes"
+    },
+    {
+      "id": "rhaegal",
+      "role": "Hatches from the ashes"
+    },
+    {
+      "id": "viserion",
+      "role": "Hatches from the ashes"
+    }
+  ],
+  "youtube": {
+    "id": "7IR8wUAvErU"
+  }
+}

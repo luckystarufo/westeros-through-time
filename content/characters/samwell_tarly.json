@@ -1,0 +1,14 @@
+{
+  "id": "samwell_tarly",
+  "name": "Samwell Tarly",
+  "house": "Night's Watch · Maester",
+  "color": "#a8b890",
+  "src": "got",
+  "bio": "A timid, bookish boy who becomes a Night's Watch steward, a reader, and finally a maester.",
+  "video": {
+    "label": "Samwell Tarly",
+    "search": "Game of Thrones Samwell Tarly journey Citadel Oldtown Night's Watch"
+  },
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Samwell_Tarly"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "mad-king-killed",
+  "title": "Jaime kills the Mad King",
+  "type": "assassination",
+  "style": "stab",
+  "src": "lore",
+  "year": 283.2,
+  "end": 283.3,
+  "place": "King's Landing",
+  "at": "King's Landing",
+  "summary": "As the city falls, a young knight of the Kingsguard stabs his own king in the back.",
+  "video": {
+    "label": "Jaime kills Aerys Mad King throne room",
+    "search": "Game of Thrones Jaime kills Aerys Mad King throne room scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "jaime_lannister",
+      "role": "Kills the Mad King"
+    },
+    {
+      "id": "aerys_ii_targaryen",
+      "role": "Is killed"
+    },
+    {
+      "id": "tywin_lannister",
+      "role": "Sacks the city"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "robb_stark",
+  "name": "Robb Stark",
+  "house": "House Stark · King in the North",
+  "color": "#6fa86f",
+  "src": "got",
+  "bio": "Eldest son of Eddard Stark, proclaimed King in the North after his father's death, he wins every battle but cannot win the war.",
+  "video": {
+    "label": "Robb Stark",
+    "search": "Game of Thrones Robb Stark King in the North journey Red Wedding"
+  },
+  "dies": 299.65,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Robb_Stark"
+}

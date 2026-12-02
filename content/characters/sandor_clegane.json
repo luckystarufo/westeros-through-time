@@ -1,0 +1,15 @@
+{
+  "id": "sandor_clegane",
+  "name": "Sandor Clegane",
+  "house": "The Hound",
+  "color": "#8a6a4a",
+  "src": "got",
+  "bio": "A scarred, sharp-tongued fighter who hates knights and fire.",
+  "video": {
+    "label": "Sandor Clegane",
+    "search": "Game of Thrones Sandor Clegane The Hound journey Arya"
+  },
+  "dies": 304.85,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Sandor_Clegane"
+}

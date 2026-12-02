@@ -1,0 +1,61 @@
+{
+  "id": "driftmark",
+  "title": "Aemond claims Vhagar",
+  "type": "duel",
+  "style": "beach",
+  "src": "hotd",
+  "year": 120.5,
+  "end": 120.6,
+  "place": "Driftmark",
+  "ll": [
+    5.6,
+    23.6
+  ],
+  "summary": "After a funeral, a boy takes the orphaned dragon of the dead queen. A fight with his cousins on the beach ends with him losing an eye.",
+  "video": {
+    "label": "Driftmark Aemond Vhagar Lucerys eye",
+    "search": "House of the Dragon Driftmark Aemond Vhagar Lucerys eye scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "aemond_targaryen",
+      "role": "Claims a dragon and loses an eye"
+    },
+    {
+      "id": "vhagar",
+      "role": "Is claimed by a boy"
+    },
+    {
+      "id": "lucerys_velaryon",
+      "role": "Cuts the boy's eye"
+    },
+    {
+      "id": "jacaerys_velaryon",
+      "role": "Fights beside his brother"
+    },
+    {
+      "id": "aegon_ii_targaryen",
+      "role": "Stands with his brother"
+    },
+    {
+      "id": "rhaenyra_targaryen",
+      "role": "Attends the funeral"
+    },
+    {
+      "id": "daemon_targaryen",
+      "role": "Mourns his wife"
+    },
+    {
+      "id": "corlys_velaryon",
+      "role": "Mourns his daughter"
+    },
+    {
+      "id": "laena_velaryon",
+      "role": "Is mourned at her funeral"
+    }
+  ],
+  "youtube": {
+    "id": "JBYJe0bEtJo"
+  }
+}

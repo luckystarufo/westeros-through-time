@@ -1,0 +1,40 @@
+{
+  "id": "rhaenyra-heir",
+  "title": "Rhaenyra is named heir",
+  "type": "ceremony",
+  "style": "court",
+  "src": "hotd",
+  "year": 105.0,
+  "end": 105.1,
+  "place": "King's Landing",
+  "at": "King's Landing",
+  "summary": "The king names his daughter his heir, and the lords of the realm kneel and swear to her.",
+  "video": {
+    "label": "Rhaenyra named heir Viserys council",
+    "search": "House of the Dragon Rhaenyra named heir Viserys council scene"
+  },
+  "verified": false,
+  "major": true,
+  "short": "Rhaenyra heir",
+  "characters": [
+    {
+      "id": "rhaenyra_targaryen",
+      "role": "Is named heir"
+    },
+    {
+      "id": "viserys_i_targaryen",
+      "role": "Names his daughter heir"
+    },
+    {
+      "id": "daemon_targaryen",
+      "role": "Is passed over"
+    },
+    {
+      "id": "otto_hightower",
+      "role": "Serves as Hand"
+    }
+  ],
+  "youtube": {
+    "id": "Q1eMhyDIX_A"
+  }
+}

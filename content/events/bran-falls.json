@@ -1,0 +1,36 @@
+{
+  "id": "bran-falls",
+  "title": "Bran falls from the tower",
+  "type": "assassination",
+  "style": "stab",
+  "src": "got",
+  "year": 298.0,
+  "end": 298.1,
+  "place": "Winterfell",
+  "at": "Winterfell",
+  "summary": "Bran climbs a ruined tower and sees something he should not. He is thrown from the window and left for dead.",
+  "video": {
+    "label": "Bran falls tower Jaime pushes",
+    "search": "Game of Thrones Bran falls tower Jaime pushes scene"
+  },
+  "verified": false,
+  "major": true,
+  "short": "Game begins",
+  "characters": [
+    {
+      "id": "bran_stark",
+      "role": "Is thrown from the window"
+    },
+    {
+      "id": "jaime_lannister",
+      "role": "Pushes the boy out"
+    },
+    {
+      "id": "cersei_lannister",
+      "role": "Caught with her brother"
+    }
+  ],
+  "youtube": {
+    "id": "bAvgH1PEgb8"
+  }
+}

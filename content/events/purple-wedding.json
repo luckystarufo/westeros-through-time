@@ -1,0 +1,54 @@
+{
+  "id": "purple-wedding",
+  "title": "The Purple Wedding",
+  "type": "assassination",
+  "style": "poison",
+  "src": "got",
+  "year": 300.0,
+  "end": 300.1,
+  "place": "King's Landing",
+  "at": "King's Landing",
+  "summary": "At his own wedding feast, the young king raises a cup of wine and chokes in front of the whole court.",
+  "video": {
+    "label": "Joffrey poisoned Purple Wedding",
+    "search": "Game of Thrones Joffrey poisoned Purple Wedding scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "joffrey_baratheon",
+      "role": "Is poisoned"
+    },
+    {
+      "id": "cersei_lannister",
+      "role": "Holds her dying son"
+    },
+    {
+      "id": "tyrion_lannister",
+      "role": "Is accused of the murder"
+    },
+    {
+      "id": "jaime_lannister",
+      "role": "Stands at his son's side"
+    },
+    {
+      "id": "sansa_stark",
+      "role": "Is spirited away"
+    },
+    {
+      "id": "petyr_baelish",
+      "role": "Helps Sansa escape"
+    },
+    {
+      "id": "tywin_lannister",
+      "role": "Presides over the feast"
+    },
+    {
+      "id": "oberyn_martell",
+      "role": "Guest of the court"
+    }
+  ],
+  "youtube": {
+    "id": "Gh1y_ZMOSB4"
+  }
+}

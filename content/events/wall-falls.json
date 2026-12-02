@@ -1,0 +1,34 @@
+{
+  "id": "wall-falls",
+  "title": "The Wall falls",
+  "type": "dragonfire",
+  "style": "wall",
+  "src": "got",
+  "year": 304.1,
+  "end": 304.2,
+  "place": "Eastwatch",
+  "at": "Eastwatch-by-the-Sea",
+  "summary": "The risen dragon breathes blue fire at the great ice wall, and a section collapses to let the dead in.",
+  "video": {
+    "label": "Wall falls Viserion blue fire",
+    "search": "Game of Thrones Wall falls Viserion blue fire scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "viserion",
+      "role": "Burns the Wall"
+    },
+    {
+      "id": "tormund_giantsbane",
+      "role": "Escapes the collapse"
+    },
+    {
+      "id": "night_king",
+      "role": "Rides the risen dragon at the Wall"
+    }
+  ],
+  "youtube": {
+    "id": "7Y-v32SZc2g"
+  }
+}

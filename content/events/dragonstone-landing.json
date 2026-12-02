@@ -1,0 +1,46 @@
+{
+  "id": "dragonstone-landing",
+  "title": "Daenerys lands at Dragonstone",
+  "type": "voyage",
+  "style": "landing",
+  "src": "got",
+  "year": 303.4,
+  "end": 303.5,
+  "place": "Dragonstone",
+  "at": "Dragonstone",
+  "summary": "With three dragons overhead, the last of the old line's children comes ashore at the ancestral castle.",
+  "video": {
+    "label": "Daenerys arrives Dragonstone",
+    "search": "Game of Thrones Daenerys arrives Dragonstone scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "daenerys_targaryen",
+      "role": "Lands at last"
+    },
+    {
+      "id": "tyrion_lannister",
+      "role": "Walks beside her"
+    },
+    {
+      "id": "varys",
+      "role": "Walks beside her"
+    },
+    {
+      "id": "drogon",
+      "role": "Circles overhead"
+    },
+    {
+      "id": "rhaegal",
+      "role": "Circles overhead"
+    },
+    {
+      "id": "viserion",
+      "role": "Circles overhead"
+    }
+  ],
+  "youtube": {
+    "id": "yCsEgN-EaFs"
+  }
+}

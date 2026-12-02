@@ -1,0 +1,15 @@
+{
+  "id": "leaf",
+  "name": "Leaf",
+  "house": "Children of the Forest",
+  "color": "#8ab08a",
+  "src": "lore",
+  "bio": "One of the small, old forest people.",
+  "video": {
+    "label": "Leaf",
+    "search": "Game of Thrones Leaf Children of the Forest"
+  },
+  "dies": 302.55,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Leaf"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "bran_stark",
+  "name": "Bran Stark",
+  "house": "House Stark · the Three-Eyed Raven",
+  "color": "#7aa89a",
+  "src": "got",
+  "bio": "A boy who falls from a tower, loses the use of his legs, and gains a vision across time.",
+  "video": {
+    "label": "Bran Stark",
+    "search": "Game of Thrones Bran Stark journey Three-Eyed Raven"
+  },
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Bran_Stark"
+}

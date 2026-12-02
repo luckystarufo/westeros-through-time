@@ -1,0 +1,38 @@
+{
+  "id": "daenerys-killed",
+  "title": "Jon kills Daenerys",
+  "type": "assassination",
+  "style": "stab",
+  "src": "got",
+  "year": 304.9,
+  "end": 305.0,
+  "place": "King's Landing",
+  "at": "King's Landing",
+  "summary": "In the ruined throne room, the man who loves her takes a knife and kills the queen.",
+  "video": {
+    "label": "Jon kills Daenerys throne room",
+    "search": "Game of Thrones Jon kills Daenerys throne room scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "jon_snow",
+      "role": "Kills her"
+    },
+    {
+      "id": "daenerys_targaryen",
+      "role": "Is killed"
+    },
+    {
+      "id": "drogon",
+      "role": "Melts the Iron Throne"
+    },
+    {
+      "id": "tyrion_lannister",
+      "role": "Is arrested for treason"
+    }
+  ],
+  "youtube": {
+    "id": "64c4tyljOvs"
+  }
+}

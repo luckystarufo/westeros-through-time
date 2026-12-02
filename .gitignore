@@ -1,0 +1,11 @@
+.venv/
+data/raw/
+.DS_Store
+__MACOSX/
+__pycache__/
+*.pyc
+# the theme song is copyrighted: bring your own (see README)
+web/audio/*
+!web/audio/.gitkeep
+# scene-lab recordings (large GIFs, made locally)
+previews/

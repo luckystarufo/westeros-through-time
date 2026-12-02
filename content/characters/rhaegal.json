@@ -1,0 +1,17 @@
+{
+  "id": "rhaegal",
+  "name": "Rhaegal",
+  "house": "Dragon · Daenerys's mount",
+  "color": "#3a7a4a",
+  "src": "got",
+  "bio": "The green-and-bronze dragon, who is the most loyal to Jon.",
+  "video": {
+    "label": "Rhaegal",
+    "search": "Game of Thrones Rhaegal dragon scenes"
+  },
+  "fly": true,
+  "dies": 304.75,
+  "verified": false,
+  "kind": "dragon",
+  "wiki": "https://gameofthrones.fandom.com/wiki/Rhaegal"
+}

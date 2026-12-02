@@ -1,0 +1,27 @@
+{
+  "id": "bran-travels-north",
+  "title": "Bran travels north",
+  "type": "voyage",
+  "style": "trip",
+  "src": "got",
+  "year": 300.1,
+  "end": 300.2,
+  "place": "Winterfell → Craster's Keep",
+  "ll": [31.454, 16.093],
+  "journey": {
+    "from": "Winterfell",
+    "to": "Craster's Keep"
+  },
+  "characters": [
+    {
+      "id": "bran_stark",
+      "role": "Travels north beyond the Wall"
+    }
+  ],
+  "summary": "A boy who cannot walk is carried north, past the Wall, on a quest his dreams have pointed him at.",
+  "video": {
+    "label": "Bran travels north",
+    "search": "Game of Thrones Bran Stark journey north Craster's Keep"
+  },
+  "verified": false
+}

@@ -1,0 +1,16 @@
+{
+  "id": "vhagar",
+  "name": "Vhagar",
+  "house": "Dragon · Aemond's mount",
+  "color": "#5a5a4a",
+  "src": "hotd",
+  "bio": "The largest living dragon, an old queen who has had many riders.",
+  "video": {
+    "label": "Vhagar",
+    "search": "House of the Dragon Vhagar dragon scenes"
+  },
+  "fly": true,
+  "verified": false,
+  "kind": "dragon",
+  "wiki": "https://gameofthrones.fandom.com/wiki/Vhagar"
+}

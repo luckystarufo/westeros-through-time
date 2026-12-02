@@ -1,0 +1,38 @@
+{
+  "id": "the-door",
+  "title": "The Door: the dead attack",
+  "type": "undead",
+  "style": "door",
+  "src": "got",
+  "year": 302.5,
+  "end": 302.6,
+  "place": "Beyond the Wall (the cave)",
+  "ll": [
+    42.0,
+    19.0
+  ],
+  "summary": "In a vision, a boy sees the dead break into a cave. A friend holds the door while the others escape.",
+  "video": {
+    "label": "Hold the Door Hodor Bran cave wights",
+    "search": "Game of Thrones Hold the Door Hodor Bran cave wights scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "bran_stark",
+      "role": "Sees the dead in his vision"
+    },
+    {
+      "id": "leaf",
+      "role": "Throws fire at the dead"
+    },
+    {
+      "id": "night_king",
+      "role": "Leads the dead against the cave"
+    }
+  ],
+  "youtube": {
+    "id": "Xx0wvv3RclY",
+    "start": 5
+  }
+}

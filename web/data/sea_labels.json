@@ -1,0 +1,37 @@
+[
+ {
+  "name": "Sunset Sea",
+  "the": true,
+  "lat": -1.41,
+  "lng": 1.66,
+  "size": 4
+ },
+ {
+  "name": "Summer Sea",
+  "the": false,
+  "lat": -22.9,
+  "lng": 37.42,
+  "size": 5
+ },
+ {
+  "name": "Narrow Sea",
+  "the": true,
+  "lat": 3.74,
+  "lng": 27.01,
+  "size": 4
+ },
+ {
+  "name": "Shivering Sea",
+  "the": true,
+  "lat": 23.0,
+  "lng": 62.1,
+  "size": 5
+ },
+ {
+  "name": "Gulf of Grief",
+  "the": true,
+  "lat": -25.49,
+  "lng": 61.62,
+  "size": 4
+ }
+]

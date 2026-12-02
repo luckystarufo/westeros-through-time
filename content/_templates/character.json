@@ -1,0 +1,11 @@
+{
+  "id": "TODO_snake_case_name",
+  "name": "TODO Full Name",
+  "house": "TODO House · Title",
+  "color": "#8a8a8a",
+  "src": "got",
+  "bio": "TODO one or two sentences, in your own words.",
+  "video": { "label": "TODO short link text", "search": "TODO words for a YouTube search" },
+  "wiki": "https://gameofthrones.fandom.com/wiki/TODO_Page_Name",
+  "verified": false
+}

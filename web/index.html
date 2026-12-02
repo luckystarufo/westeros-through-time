@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Westeros Through Time</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Westeros <span>through time</span></h1>
+    <div class="legend">
+      <span class="dot got"></span>Game of Thrones
+      <span class="dot hotd"></span>House of the Dragon
+      <span class="dot lore"></span>Legend &amp; history
+    </div>
+  </header>
+
+  <main>
+    <div id="map" aria-label="Map of Westeros"></div>
+
+    <details id="layers" open>
+      <summary>Show on map</summary>
+      <div class="tabs" role="tablist">
+        <button class="on" data-tab="statics" role="tab">Statics</button>
+        <button data-tab="dynamics" role="tab">Dynamics</button>
+      </div>
+      <div id="tab-statics">
+        <h4>Geography</h4>
+        <div id="list-geo"></div>
+        <h4>Units</h4>
+        <div id="list-units"></div>
+      </div>
+      <div id="tab-dynamics" hidden>
+        <label class="radio"><input type="radio" name="dyn" value="none"><span>None</span></label>
+        <label class="radio"><input type="radio" name="dyn" value="characters"><span>Characters<small>portraits that travel and fall</small></span></label>
+        <details id="char-filter"><summary>Choose characters</summary>
+          <div class="cf-actions"><button type="button" id="cf-all">Select all</button><button type="button" id="cf-none">Deselect all</button></div>
+          <div id="cf-list"></div>
+        </details>
+        <label class="radio"><input type="radio" name="dyn" value="events" checked><span>Events<small>short animated scenes</small></span></label>
+      </div>
+    </details>
+
+    <aside id="card" hidden>
+      <div id="card-tail"></div>
+      <div class="card-grip" id="card-grip" title="Drag to resize (double-click to reset)"></div>
+      <div class="card-inner">
+        <button id="card-close" aria-label="Close">&times;</button>
+        <div id="card-tag"></div>
+        <h2 id="card-title"></h2>
+        <div id="card-meta"></div>
+        <p id="card-body"></p>
+        <p id="card-who"></p>
+        <div id="card-player" hidden></div>
+        <a id="card-video" target="_blank" rel="noopener noreferrer"></a>
+      </div>
+    </aside>
+
+    <aside id="char-card" hidden>
+      <div id="char-tail"></div>
+      <div class="card-grip" id="char-grip" title="Drag to resize (double-click to reset)"></div>
+      <div class="card-inner">
+      <button id="char-close" aria-label="Close">&times;</button>
+      <div class="char-head">
+        <div class="char-photo"><span id="char-mono"></span><img id="char-photo" alt=""></div>
+        <div><h2 id="char-name"></h2><div id="char-house"></div></div>
+      </div>
+      <p id="char-bio"></p>
+      <div class="char-now">
+        <div class="char-now-label">Right now · <span id="char-year"></span> <b id="char-state" hidden>☠ Dead</b></div>
+        <div id="char-where"></div>
+        <div id="char-doing"></div>
+        <div id="char-events"></div>
+      </div>
+      <a id="char-video" target="_blank" rel="noopener noreferrer"></a>
+      </div>
+    </aside>
+
+    <div id="now" aria-live="polite"></div>
+
+  </main>
+
+  <div class="credit">
+      Basemap © <a href="https://carto.com/blog/game-of-thrones-basemap" target="_blank" rel="noopener">CARTO</a> (recoloured) · Map data by cadaei, theMountainGoat &amp; Tear (<a href="https://creativecommons.org/licenses/by-nc-sa/3.0/" target="_blank" rel="noopener">CC BY-NC-SA 3.0</a>),
+      © George R.R. Martin · Built on <a href="https://github.com/triestpa/Atlas-Of-Thrones" target="_blank" rel="noopener">Atlas of Thrones</a>
+  </div>
+
+  <footer>
+    <div class="controls">
+      <div id="year">—</div>
+      <div class="transport">
+        <button id="prev-major" title="Previous major event" aria-label="Previous major event">«</button>
+        <button id="prev-sub" title="Previous event (any level)" aria-label="Previous event (any level)">‹</button>
+        <button id="play" class="play" aria-label="Play">▶</button>
+        <button id="next-sub" title="Next event (any level)" aria-label="Next event (any level)">›</button>
+        <button id="next-major" title="Next major event" aria-label="Next major event">»</button>
+      </div>
+      <div class="right"><label class="speed" title="Playback speed">Playback speed <select id="speed"><option value="0.5">x0.5</option><option value="0.75">x0.75</option><option value="1" selected>x1</option><option value="1.5">x1.5</option><option value="2">x2</option></select></label><button id="mute" hidden aria-label="Mute music" title="Mute / unmute music">🔊</button></div>
+    </div>
+    <div class="track-wrap">
+      <div id="eras"></div>
+      <div id="ticks"></div>
+      <input id="slider" type="range" min="0" max="1000" value="0" aria-label="Timeline">
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

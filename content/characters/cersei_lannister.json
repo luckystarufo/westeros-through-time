@@ -1,0 +1,15 @@
+{
+  "id": "cersei_lannister",
+  "name": "Cersei Lannister",
+  "house": "House Lannister · Queen",
+  "color": "#c9953f",
+  "src": "got",
+  "bio": "A queen who holds the capital through the wars that follow her husband's death, and will not give it up.",
+  "video": {
+    "label": "Cersei Lannister",
+    "search": "Game of Thrones Cersei Lannister journey queen Iron Throne"
+  },
+  "dies": 304.85,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Cersei_Lannister"
+}

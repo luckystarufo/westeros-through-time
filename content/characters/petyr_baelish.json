@@ -1,0 +1,15 @@
+{
+  "id": "petyr_baelish",
+  "name": "Petyr Baelish",
+  "house": "House Baelish · Lord Protector of the Vale",
+  "color": "#8a7a9a",
+  "src": "got",
+  "bio": "Littlefinger: a self-made climber who turns chaos into a ladder.",
+  "video": {
+    "label": "Petyr Baelish",
+    "search": "Game of Thrones Petyr Baelish Littlefinger journey"
+  },
+  "dies": 304.25,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Petyr_Baelish"
+}

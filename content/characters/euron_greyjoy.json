@@ -1,0 +1,15 @@
+{
+  "id": "euron_greyjoy",
+  "name": "Euron Greyjoy",
+  "house": "House Greyjoy · King of the Iron Islands",
+  "color": "#4a6a7a",
+  "src": "got",
+  "bio": "A wild, boasting raider who takes the Iron Islands by force.",
+  "video": {
+    "label": "Euron Greyjoy",
+    "search": "Game of Thrones Euron Greyjoy fleet Iron Islands"
+  },
+  "dies": 304.85,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Euron_Greyjoy"
+}

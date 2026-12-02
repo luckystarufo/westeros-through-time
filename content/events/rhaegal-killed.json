@@ -1,0 +1,38 @@
+{
+  "id": "rhaegal-killed",
+  "title": "Rhaegal is killed at sea",
+  "type": "naval",
+  "style": "hunt",
+  "src": "got",
+  "year": 304.7,
+  "end": 304.8,
+  "place": "Sea off Dragonstone",
+  "ll": [8.5, 26.5],
+  "summary": "A green dragon is shot down by a hidden fleet's giant bolts before it can reach the island.",
+  "video": {
+    "label": "Rhaegal killed Euron scorpions sea",
+    "search": "Game of Thrones Rhaegal killed Euron scorpions sea scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "rhaegal",
+      "role": "Is shot down"
+    },
+    {
+      "id": "daenerys_targaryen",
+      "role": "Watches him fall"
+    },
+    {
+      "id": "drogon",
+      "role": "Escapes"
+    },
+    {
+      "id": "euron_greyjoy",
+      "role": "Leads the fleet that shoots"
+    }
+  ],
+  "youtube": {
+    "id": "2U9GK7MsKZY"
+  }
+}

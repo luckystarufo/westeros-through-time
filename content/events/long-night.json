@@ -1,0 +1,96 @@
+{
+  "id": "long-night",
+  "title": "The Long Night: the Battle of Winterfell",
+  "type": "undead",
+  "style": "longnight",
+  "src": "got",
+  "year": 304.5,
+  "end": 304.6,
+  "place": "Winterfell",
+  "at": "Winterfell",
+  "summary": "An army of the dead descends on the castle through a night of ice. A girl with a dagger ends it.",
+  "video": {
+    "label": "Long Night battle Winterfell Arya Night ",
+    "search": "Game of Thrones Long Night battle Winterfell Arya Night King scene"
+  },
+  "verified": false,
+  "major": true,
+  "short": "Long Night",
+  "characters": [
+    {
+      "id": "jon_snow",
+      "role": "Fights the dead"
+    },
+    {
+      "id": "daenerys_targaryen",
+      "role": "Fights from the air"
+    },
+    {
+      "id": "arya_stark",
+      "role": "Kills the Night King"
+    },
+    {
+      "id": "bran_stark",
+      "role": "Waits in the godswood"
+    },
+    {
+      "id": "samwell_tarly",
+      "role": "Holds the line"
+    },
+    {
+      "id": "tormund_giantsbane",
+      "role": "Holds the line"
+    },
+    {
+      "id": "sandor_clegane",
+      "role": "Holds the line"
+    },
+    {
+      "id": "brienne_of_tarth",
+      "role": "Holds the line"
+    },
+    {
+      "id": "jaime_lannister",
+      "role": "Holds the line"
+    },
+    {
+      "id": "theon_greyjoy",
+      "role": "Dies defending Bran"
+    },
+    {
+      "id": "davos_seaworth",
+      "role": "Holds the line"
+    },
+    {
+      "id": "tyrion_lannister",
+      "role": "Waits in the crypt"
+    },
+    {
+      "id": "sansa_stark",
+      "role": "Waits in the crypt"
+    },
+    {
+      "id": "drogon",
+      "role": "Fights from the air"
+    },
+    {
+      "id": "rhaegal",
+      "role": "Fights from the air"
+    },
+    {
+      "id": "viserion",
+      "role": "Fights for the dead"
+    },
+    {
+      "id": "melisandre",
+      "role": "Lights the trench"
+    },
+    {
+      "id": "night_king",
+      "role": "Leads the dead against Winterfell"
+    }
+  ],
+  "youtube": {
+    "id": "WDRz0ogG6UQ"
+  }
+}

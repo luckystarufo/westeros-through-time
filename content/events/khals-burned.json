@@ -1,0 +1,27 @@
+{
+  "id": "khals-burned",
+  "title": "Daenerys burns the khals",
+  "type": "ritual",
+  "style": "blaze",
+  "src": "got",
+  "year": 302.4,
+  "end": 302.5,
+  "place": "Vaes Dothrak",
+  "at": "Vaes Dothrak",
+  "summary": "Locked in a wooden temple with the horse lords who threatened her, the queen sets it alight and walks out of the flames alone.",
+  "video": {
+    "label": "Daenerys burns khals Vaes Dothrak temple",
+    "search": "Game of Thrones Daenerys burns khals Vaes Dothrak temple scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "daenerys_targaryen",
+      "role": "Burns the khals"
+    }
+  ],
+  "youtube": {
+    "id": "V3yPP5yWq4E",
+    "start": 5
+  }
+}

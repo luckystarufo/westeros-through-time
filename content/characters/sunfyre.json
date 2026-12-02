@@ -1,0 +1,16 @@
+{
+  "id": "sunfyre",
+  "name": "Sunfyre",
+  "house": "Dragon · Aegon II's mount",
+  "color": "#d4aa3a",
+  "src": "hotd",
+  "bio": "A golden dragon, the most beautiful of his kind.",
+  "video": {
+    "label": "Sunfyre",
+    "search": "House of the Dragon Sunfyre dragon scenes"
+  },
+  "fly": true,
+  "verified": false,
+  "kind": "dragon",
+  "wiki": "https://gameofthrones.fandom.com/wiki/Sunfyre"
+}

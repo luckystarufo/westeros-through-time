@@ -1,0 +1,15 @@
+{
+  "id": "catelyn_stark",
+  "name": "Catelyn Stark",
+  "house": "House Tully · Lady of Winterfell",
+  "color": "#7fa1c9",
+  "src": "got",
+  "bio": "A mother who goes to great lengths to protect her children, and pays for them.",
+  "video": {
+    "label": "Catelyn Stark",
+    "search": "Game of Thrones Catelyn Stark journey Eyrie Riverrun Twins"
+  },
+  "dies": 299.65,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Catelyn_Stark"
+}

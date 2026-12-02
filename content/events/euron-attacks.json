@@ -1,0 +1,34 @@
+{
+  "id": "euron-attacks",
+  "title": "Euron's fleet attacks the Greyjoys",
+  "type": "naval",
+  "style": "ambush",
+  "src": "got",
+  "year": 303.6,
+  "end": 303.7,
+  "place": "Sea near Dorne",
+  "ll": [-12.0, 21.0],
+  "summary": "A wedding party's fleet is ambushed at sea by a rival uncle's ships, which strike at dawn.",
+  "video": {
+    "label": "Euron Greyjoy attacks Yara Theon fleet",
+    "search": "Game of Thrones Euron Greyjoy attacks Yara Theon fleet scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "euron_greyjoy",
+      "role": "Springs the ambush"
+    },
+    {
+      "id": "yara_greyjoy",
+      "role": "Loses her fleet"
+    },
+    {
+      "id": "theon_greyjoy",
+      "role": "Jumps into the sea"
+    }
+  ],
+  "youtube": {
+    "id": "Taf_dfeM9_I"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "aegon-lands",
+  "title": "Aegon lands",
+  "type": "voyage",
+  "style": "conquest",
+  "src": "lore",
+  "year": 1.0,
+  "end": 1.1,
+  "place": "King's Landing",
+  "at": "King's Landing",
+  "summary": "A conqueror lands with his sisters and their three dragons at the mouth of the Blackwater.",
+  "video": {
+    "label": "Aegon's Conquest Aegon lands three drago",
+    "search": "Game of Thrones Aegon's Conquest Aegon lands three dragons scene"
+  },
+  "verified": false,
+  "major": true,
+  "short": "Aegon",
+  "characters": [
+    {
+      "id": "aegon_targaryen",
+      "role": "Lands with three dragons"
+    }
+  ]
+}

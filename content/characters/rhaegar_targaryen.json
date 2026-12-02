@@ -1,0 +1,15 @@
+{
+  "id": "rhaegar_targaryen",
+  "name": "Rhaegar Targaryen",
+  "house": "House Targaryen · Prince of Dragonstone",
+  "color": "#c8453a",
+  "src": "lore",
+  "bio": "A prince of songs and prophecies, with a heavy crown to wear.",
+  "video": {
+    "label": "Rhaegar Targaryen",
+    "search": "Game of Thrones Rhaegar Targaryen Lyanna Trident"
+  },
+  "dies": 283.05,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Rhaegar_Targaryen"
+}

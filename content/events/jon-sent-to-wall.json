@@ -1,0 +1,27 @@
+{
+  "id": "jon-sent-to-wall",
+  "title": "Jon is sent back to the Wall",
+  "type": "voyage",
+  "style": "trip",
+  "src": "got",
+  "year": 305.1,
+  "end": 305.2,
+  "place": "King's Landing → Castle Black",
+  "ll": [19.422, 18.966],
+  "journey": {
+    "from": "King's Landing",
+    "to": "Castle Black"
+  },
+  "characters": [
+    {
+      "id": "jon_snow",
+      "role": "Is sent back to the north"
+    }
+  ],
+  "summary": "After the war is over, the man who killed his queen is sentenced to the Night's Watch and sent north, then leaves the Wall to the free folk.",
+  "video": {
+    "label": "Jon is sent back to the Wall",
+    "search": "Game of Thrones Jon Snow sent Night's Watch Castle Black ending"
+  },
+  "verified": false
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ned-rides-south",
+  "title": "Ned rides south as Hand of the King",
+  "type": "voyage",
+  "style": "trip",
+  "src": "got",
+  "year": 298.2,
+  "end": 298.3,
+  "place": "Winterfell → King's Landing",
+  "ll": [15.283, 16.819],
+  "journey": {
+    "from": "Winterfell",
+    "to": "King's Landing"
+  },
+  "characters": [
+    {
+      "id": "eddard_stark",
+      "role": "Rides south to serve the king"
+    },
+    {
+      "id": "arya_stark",
+      "role": "Rides south with her father"
+    },
+    {
+      "id": "sansa_stark",
+      "role": "Rides south with her father"
+    }
+  ],
+  "summary": "Called to the capital by his old friend, a northern lord travels south with his daughters.",
+  "video": {
+    "label": "Ned rides south as Hand of the King",
+    "search": "Game of Thrones Ned Stark rides south King's Landing Arya Sansa"
+  },
+  "verified": false
+}

@@ -1,0 +1,38 @@
+{
+  "id": "littlefinger-executed",
+  "title": "Arya executes Littlefinger",
+  "type": "assassination",
+  "style": "public",
+  "src": "got",
+  "year": 304.2,
+  "end": 304.3,
+  "place": "Winterfell",
+  "at": "Winterfell",
+  "summary": "Tried in the great hall by the very sisters he tried to turn against each other, a schemer has his throat cut.",
+  "video": {
+    "label": "Littlefinger execution Arya Sansa",
+    "search": "Game of Thrones Littlefinger execution Arya Sansa scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "arya_stark",
+      "role": "Executes him"
+    },
+    {
+      "id": "sansa_stark",
+      "role": "Accuses him"
+    },
+    {
+      "id": "petyr_baelish",
+      "role": "Is executed"
+    },
+    {
+      "id": "bran_stark",
+      "role": "Tells his crimes"
+    }
+  ],
+  "youtube": {
+    "id": "THhJgUswmwE"
+  }
+}

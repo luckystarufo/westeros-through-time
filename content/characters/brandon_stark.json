@@ -1,0 +1,15 @@
+{
+  "id": "brandon_stark",
+  "name": "Brandon Stark",
+  "house": "House Stark · Heir to Winterfell",
+  "color": "#9ab4cc",
+  "src": "lore",
+  "bio": "The eldest son of Rickard, a bold and hot-tempered heir.",
+  "video": {
+    "label": "Brandon Stark",
+    "search": "Game of Thrones Brandon Stark Rickard Mad King"
+  },
+  "dies": 282.05,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Brandon_Stark"
+}

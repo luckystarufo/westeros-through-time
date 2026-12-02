@@ -1,0 +1,15 @@
+{
+  "id": "joffrey_baratheon",
+  "name": "Joffrey Baratheon",
+  "house": "House Baratheon · King",
+  "color": "#e8c04a",
+  "src": "got",
+  "bio": "A cruel boy king whose pride starts a war and loses him friends and family.",
+  "video": {
+    "label": "Joffrey Baratheon",
+    "search": "Game of Thrones Joffrey Baratheon king scenes"
+  },
+  "dies": 300.05,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Joffrey_Baratheon"
+}

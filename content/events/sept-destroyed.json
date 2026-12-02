@@ -1,0 +1,28 @@
+{
+  "id": "sept-destroyed",
+  "title": "The Sept of Baelor is destroyed",
+  "type": "wildfire",
+  "style": "sept",
+  "src": "got",
+  "year": 302.9,
+  "end": 303.0,
+  "place": "King's Landing",
+  "at": "King's Landing",
+  "summary": "As the trial begins, green light creeps through the windows and the great sept blows apart with everyone inside.",
+  "video": {
+    "label": "Sept of Baelor explosion wildfire Cersei",
+    "search": "Game of Thrones Sept of Baelor explosion wildfire Cersei scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "cersei_lannister",
+      "role": "Watches from the keep"
+    }
+  ],
+  "youtube": {
+    "id": "QHYL-uiLJ14",
+    "start": 4,
+    "end": 180
+  }
+}

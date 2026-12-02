@@ -1,0 +1,31 @@
+{
+  "id": "tyrion-flees-to-pentos",
+  "title": "Tyrion flees to Pentos",
+  "type": "voyage",
+  "style": "trip",
+  "src": "got",
+  "year": 300.9,
+  "end": 301.0,
+  "place": "King's Landing → Pentos",
+  "ll": [4.293, 25.103],
+  "journey": {
+    "from": "King's Landing",
+    "to": "Pentos"
+  },
+  "characters": [
+    {
+      "id": "tyrion_lannister",
+      "role": "Escapes across the sea"
+    },
+    {
+      "id": "varys",
+      "role": "Hides him on a ship"
+    }
+  ],
+  "summary": "A man who has just killed his father is smuggled out of the capital in a crate and across the sea.",
+  "video": {
+    "label": "Tyrion flees to Pentos",
+    "search": "Game of Thrones Tyrion Varys escape King's Landing Pentos"
+  },
+  "verified": false
+}

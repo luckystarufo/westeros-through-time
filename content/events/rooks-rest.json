@@ -1,0 +1,46 @@
+{
+  "id": "rooks-rest",
+  "title": "Rook's Rest",
+  "type": "dragon_duel",
+  "style": "rook",
+  "src": "hotd",
+  "year": 129.8,
+  "end": 130.0,
+  "place": "Rook's Rest",
+  "at": "Rook's Rest",
+  "summary": "A red dragon burns a camp and fights a gold one in the air. A black one flies in and brings her down.",
+  "video": {
+    "label": "Rook's Rest Rhaenys Meleys Vhagar Sunfyr",
+    "search": "House of the Dragon Rook's Rest Rhaenys Meleys Vhagar Sunfyre scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "rhaenys_targaryen",
+      "role": "Dies on her dragon"
+    },
+    {
+      "id": "meleys",
+      "role": "Is brought down"
+    },
+    {
+      "id": "aegon_ii_targaryen",
+      "role": "Fights from his dragon"
+    },
+    {
+      "id": "sunfyre",
+      "role": "Is hit by friendly fire"
+    },
+    {
+      "id": "aemond_targaryen",
+      "role": "Brings down the queen"
+    },
+    {
+      "id": "vhagar",
+      "role": "Brings down the queen"
+    }
+  ],
+  "youtube": {
+    "id": "a-O6nm9KF8E"
+  }
+}

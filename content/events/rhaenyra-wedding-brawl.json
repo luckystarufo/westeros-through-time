@@ -1,0 +1,42 @@
+{
+  "id": "rhaenyra-wedding-brawl",
+  "title": "The brawl at Rhaenyra's wedding",
+  "type": "duel",
+  "style": "brawl",
+  "src": "hotd",
+  "year": 114.0,
+  "end": 114.1,
+  "place": "King's Landing",
+  "at": "King's Landing",
+  "summary": "A dance turns into a brawl as a knight of the Kingsguard beats a man to death.",
+  "video": {
+    "label": "Criston Cole Joffrey Lonmouth fight wedd",
+    "search": "House of the Dragon Criston Cole Joffrey Lonmouth fight wedding scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "criston_cole",
+      "role": "Kills a man at the wedding"
+    },
+    {
+      "id": "rhaenyra_targaryen",
+      "role": "Is married"
+    },
+    {
+      "id": "laenor_velaryon",
+      "role": "Marries Rhaenyra"
+    },
+    {
+      "id": "viserys_i_targaryen",
+      "role": "Watches the wedding"
+    },
+    {
+      "id": "alicent_hightower",
+      "role": "Watches the wedding"
+    }
+  ],
+  "youtube": {
+    "id": "AbB4S2Q5skY"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "rickard-burned",
+  "title": "The Mad King burns Rickard Stark",
+  "type": "assassination",
+  "style": "public",
+  "src": "lore",
+  "year": 282.0,
+  "end": 282.1,
+  "place": "King's Landing",
+  "at": "King's Landing",
+  "summary": "A lord of the north is burned alive in the throne room, and his son strangles himself trying to save him.",
+  "video": {
+    "label": "Rickard Stark burned Mad King Aerys visi",
+    "search": "Game of Thrones Rickard Stark burned Mad King Aerys vision scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "aerys_ii_targaryen",
+      "role": "Burns him"
+    },
+    {
+      "id": "rickard_stark",
+      "role": "Is burned alive"
+    },
+    {
+      "id": "brandon_stark",
+      "role": "Is strangled"
+    }
+  ]
+}

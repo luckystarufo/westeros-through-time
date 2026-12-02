@@ -1,0 +1,39 @@
+{
+  "id": "loot-train",
+  "title": "The Loot Train attack",
+  "type": "dragonfire",
+  "style": "army",
+  "src": "got",
+  "year": 303.8,
+  "end": 303.9,
+  "place": "The Reach",
+  "ll": [
+    -0.5,
+    12.5
+  ],
+  "summary": "A baggage column is caught on open ground by a dragon, and the army that guards it is burned.",
+  "video": {
+    "label": "Loot Train attack Drogon Jaime Bronn",
+    "search": "Game of Thrones Loot Train attack Drogon Jaime Bronn scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "daenerys_targaryen",
+      "role": "Burns the army from the sky"
+    },
+    {
+      "id": "drogon",
+      "role": "Rains fire"
+    },
+    {
+      "id": "jaime_lannister",
+      "role": "Charges at the dragon"
+    }
+  ],
+  "youtube": {
+    "id": "5vGpAaxiv7A",
+    "start": 0,
+    "end": 180
+  }
+}

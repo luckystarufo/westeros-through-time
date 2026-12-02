@@ -1,0 +1,30 @@
+{
+  "id": "alicent-poisons-aemond",
+  "title": "Alicent poisons Aemond",
+  "type": "assassination",
+  "style": "poison",
+  "src": "hotd",
+  "year": 130.6,
+  "end": 130.7,
+  "place": "Harrenhal",
+  "at": "Harrenhal",
+  "summary": "A mother, afraid of what her son has become, mixes something in his cup.",
+  "video": {
+    "label": "Alicent poisons Aemond",
+    "search": "House of the Dragon Alicent poisons Aemond scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "alicent_hightower",
+      "role": "Poisons her son"
+    },
+    {
+      "id": "aemond_targaryen",
+      "role": "Is poisoned"
+    }
+  ],
+  "youtube": {
+    "id": "W33CHbVnXAM"
+  }
+}

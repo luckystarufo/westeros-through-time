@@ -1,0 +1,15 @@
+{
+  "id": "night_king",
+  "name": "Night King",
+  "house": "White Walkers · the Night King",
+  "color": "#9ad4f0",
+  "src": "got",
+  "bio": "The first of the White Walkers, made long ago by the Children of the Forest, who leads an army of the dead south against the living.",
+  "video": {
+    "label": "Night King",
+    "search": "Game of Thrones Night King scenes Hardhome Viserion Long Night"
+  },
+  "dies": 304.59,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Night_King"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "aerys_ii_targaryen",
+  "name": "Aerys II Targaryen",
+  "house": "House Targaryen · the Mad King",
+  "color": "#c04a2a",
+  "src": "lore",
+  "bio": "The last Targaryen king, who loved fire and trusted no one.",
+  "video": {
+    "label": "Aerys II Targaryen",
+    "search": "Game of Thrones Mad King Aerys wildfire"
+  },
+  "dies": 283.25,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Aerys_II_Targaryen"
+}

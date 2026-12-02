@@ -1,0 +1,34 @@
+{
+  "id": "shireen-burned",
+  "title": "Shireen is burned alive",
+  "type": "ritual",
+  "style": "stake",
+  "src": "got",
+  "year": 301.8,
+  "end": 301.9,
+  "place": "Stannis's camp near Winterfell",
+  "ll": [24.0, 15.4],
+  "summary": "A king trying to win a war gives his own daughter to the fire in front of his army.",
+  "video": {
+    "label": "Shireen Baratheon burned stake",
+    "search": "Game of Thrones Shireen Baratheon burned stake scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "stannis_baratheon",
+      "role": "Gives up his daughter"
+    },
+    {
+      "id": "melisandre",
+      "role": "Lights the fire"
+    },
+    {
+      "id": "davos_seaworth",
+      "role": "Waits in the cells"
+    }
+  ],
+  "youtube": {
+    "id": "xnxfq7etN-w"
+  }
+}

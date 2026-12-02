@@ -1,0 +1,27 @@
+{
+  "id": "arya-sails-west",
+  "title": "Arya sails west",
+  "type": "voyage",
+  "style": "trip",
+  "src": "got",
+  "year": 305.2,
+  "end": 305.3,
+  "place": "King's Landing → The Sunset Sea",
+  "ll": [2.977, 8.039],
+  "journey": {
+    "from": "King's Landing",
+    "to": [2.0, -3.0, "The Sunset Sea"]
+  },
+  "characters": [
+    {
+      "id": "arya_stark",
+      "role": "Sails west of the known world"
+    }
+  ],
+  "summary": "With nowhere left in the old world, the girl takes a ship to see what is west of Westeros.",
+  "video": {
+    "label": "Arya sails west",
+    "search": "Game of Thrones Arya Stark sails west ending Westeros"
+  },
+  "verified": false
+}

@@ -1,0 +1,38 @@
+{
+  "id": "rhaenyra-throne",
+  "title": "Rhaenyra takes the Iron Throne",
+  "type": "ceremony",
+  "style": "court",
+  "src": "hotd",
+  "year": 130.5,
+  "end": 130.6,
+  "place": "King's Landing",
+  "at": "King's Landing",
+  "summary": "The queen who was cheated of the throne walks into the throne room and takes it.",
+  "video": {
+    "label": "Rhaenyra takes the Iron Throne Otto High",
+    "search": "House of the Dragon Rhaenyra takes the Iron Throne Otto Hightower scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "rhaenyra_targaryen",
+      "role": "Takes the Iron Throne"
+    },
+    {
+      "id": "otto_hightower",
+      "role": "Is beheaded"
+    },
+    {
+      "id": "daemon_targaryen",
+      "role": "Stands at her side"
+    },
+    {
+      "id": "syrax",
+      "role": "Waits outside"
+    }
+  ],
+  "youtube": {
+    "id": "8yOEsY0rZHU"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "field-of-fire",
+  "title": "The Field of Fire",
+  "type": "dragonfire",
+  "style": "army",
+  "src": "lore",
+  "year": 2.0,
+  "end": 2.1,
+  "place": "The Reach",
+  "ll": [-0.5, 12.5],
+  "summary": "Two kings' armies are caught in the open by two dragons, and thousands burn.",
+  "video": {
+    "label": "Field of Fire Aegon conquest Reach army",
+    "search": "Game of Thrones Field of Fire Aegon conquest Reach army scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "aegon_targaryen",
+      "role": "Burns two armies"
+    }
+  ]
+}

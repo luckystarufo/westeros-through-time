@@ -1,0 +1,26 @@
+{
+  "id": "harrenhal-fire",
+  "title": "The fire at Harrenhal",
+  "type": "assassination",
+  "style": "stab",
+  "src": "hotd",
+  "year": 120.0,
+  "end": 120.1,
+  "place": "Harrenhal",
+  "at": "Harrenhal",
+  "summary": "In the night, a quiet man has the lord's rooms set alight so that nobody who was in them comes out.",
+  "video": {
+    "label": "Harrenhal fire Larys Strong Lyonel Harwi",
+    "search": "House of the Dragon Harrenhal fire Larys Strong Lyonel Harwin scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "larys_strong",
+      "role": "Has the fire set"
+    }
+  ],
+  "youtube": {
+    "id": "qvy3T8_uS1M"
+  }
+}

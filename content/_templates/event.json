@@ -1,0 +1,16 @@
+{
+  "id": "todo-kebab-case-id",
+  "title": "TODO Title",
+  "type": "battle",
+  "src": "got",
+  "year": 0,
+  "end": 1,
+  "place": "TODO name shown on the card",
+  "at": "King's Landing",
+  "summary": "TODO two or three sentences, in your own words.",
+  "video": { "label": "TODO short link text", "search": "TODO words for a YouTube search" },
+  "characters": [
+    { "id": "jon_snow", "role": "TODO what they do here" }
+  ],
+  "verified": false
+}

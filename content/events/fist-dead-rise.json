@@ -1,0 +1,27 @@
+{
+  "id": "fist-dead-rise",
+  "title": "The dead rise at the Fist of the First Men",
+  "type": "undead",
+  "style": "rise",
+  "src": "got",
+  "year": 299.9,
+  "end": 300.0,
+  "place": "Fist of the First Men",
+  "at": "Fist of the First Men",
+  "summary": "On an ancient hilltop camp beyond the Wall, the rangers find a ring of their own dead and stand against what comes at night.",
+  "video": {
+    "label": "Fist of the First Men white walkers wigh",
+    "search": "Game of Thrones Fist of the First Men white walkers wights attack scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "jon_snow",
+      "role": "Holds the Fist"
+    },
+    {
+      "id": "samwell_tarly",
+      "role": "Sees the dead rise"
+    }
+  ]
+}

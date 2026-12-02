@@ -1,0 +1,7 @@
+{
+  "id": "todo_type_id",
+  "label": "TODO Label",
+  "glyph": "●",
+  "status": "draft",
+  "description": "TODO one sentence: what the animation shows."
+}

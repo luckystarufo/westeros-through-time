@@ -1,0 +1,34 @@
+{
+  "id": "tumbleton",
+  "title": "The Battle of Tumbleton",
+  "type": "battle",
+  "style": "tumbleton",
+  "src": "hotd",
+  "year": 130.7,
+  "end": 130.8,
+  "place": "Tumbleton",
+  "at": "Tumbleton",
+  "summary": "A town on the river road is taken by an army and its dragons and left in ruins.",
+  "video": {
+    "label": "Battle of Tumbleton Daemon Aemond",
+    "search": "House of the Dragon Battle of Tumbleton Daemon Aemond scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "aemond_targaryen",
+      "role": "Burns the town"
+    },
+    {
+      "id": "vhagar",
+      "role": "Burns the town"
+    },
+    {
+      "id": "helaena_targaryen",
+      "role": "Dies in the town"
+    }
+  ],
+  "youtube": {
+    "id": "xn1eUI2sbYw"
+  }
+}

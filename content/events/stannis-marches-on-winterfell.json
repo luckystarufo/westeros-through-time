@@ -1,0 +1,31 @@
+{
+  "id": "stannis-marches-on-winterfell",
+  "title": "Stannis marches on Winterfell",
+  "type": "voyage",
+  "style": "trip",
+  "src": "got",
+  "year": 301.3,
+  "end": 301.4,
+  "place": "Castle Black → Stannis's camp near Winterfell",
+  "ll": [29.445, 17.127],
+  "journey": {
+    "from": "Castle Black",
+    "to": [24.0, 15.4, "Stannis's camp near Winterfell"]
+  },
+  "characters": [
+    {
+      "id": "stannis_baratheon",
+      "role": "Marches his army south"
+    },
+    {
+      "id": "melisandre",
+      "role": "Marches with the king"
+    }
+  ],
+  "summary": "With the wildling army beaten, a king leaves Castle Black and marches south in the snow towards a northern stronghold.",
+  "video": {
+    "label": "Stannis marches on Winterfell",
+    "search": "Game of Thrones Stannis army marches Winterfell snow"
+  },
+  "verified": false
+}

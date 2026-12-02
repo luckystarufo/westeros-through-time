@@ -1,0 +1,16 @@
+{
+  "id": "rhaenys_targaryen",
+  "name": "Rhaenys Targaryen",
+  "house": "House Velaryon · the Queen Who Never Was",
+  "color": "#4aa3a0",
+  "src": "hotd",
+  "bio": "A Targaryen princess passed over for the throne, who rides her dragon into one last battle.",
+  "video": {
+    "label": "Rhaenys Targaryen",
+    "search": "House of the Dragon Rhaenys Targaryen Meleys Rook's Rest"
+  },
+  "fly": true,
+  "dies": 129.9,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Rhaenys_Targaryen_(daughter_of_Aemon)"
+}

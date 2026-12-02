@@ -1,0 +1,42 @@
+{
+  "id": "renly-killed",
+  "title": "Renly is killed by Melisandre's shadow",
+  "type": "assassination",
+  "style": "magic",
+  "src": "got",
+  "year": 299.2,
+  "end": 299.3,
+  "place": "Renly's camp, near Storm's End",
+  "at": "Storm's End",
+  "summary": "In his own tent, a claimant to the throne is cut down by a black shadow that nobody can stop.",
+  "video": {
+    "label": "Renly Baratheon death shadow Melisandre",
+    "search": "Game of Thrones Renly Baratheon death shadow Melisandre scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "stannis_baratheon",
+      "role": "His brother dies by his priestess's magic"
+    },
+    {
+      "id": "melisandre",
+      "role": "Gives birth to the shadow"
+    },
+    {
+      "id": "davos_seaworth",
+      "role": "Brings her ashore"
+    },
+    {
+      "id": "brienne_of_tarth",
+      "role": "Sees her king die"
+    },
+    {
+      "id": "catelyn_stark",
+      "role": "Sees Renly die"
+    }
+  ],
+  "youtube": {
+    "id": "gj0bO_UaV20"
+  }
+}

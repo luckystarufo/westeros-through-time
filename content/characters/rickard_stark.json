@@ -1,0 +1,15 @@
+{
+  "id": "rickard_stark",
+  "name": "Rickard Stark",
+  "house": "House Stark · Lord of Winterfell",
+  "color": "#7a9ab8",
+  "src": "lore",
+  "bio": "The Lord of Winterfell, who answers a king's summons.",
+  "video": {
+    "label": "Rickard Stark",
+    "search": "Game of Thrones Rickard Stark Winterfell"
+  },
+  "dies": 282.05,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Rickard_Stark"
+}

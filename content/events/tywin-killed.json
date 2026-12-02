@@ -1,0 +1,38 @@
+{
+  "id": "tywin-killed",
+  "title": "Tyrion kills Tywin",
+  "type": "assassination",
+  "style": "stab",
+  "src": "got",
+  "year": 300.7,
+  "end": 300.8,
+  "place": "King's Landing",
+  "at": "King's Landing",
+  "summary": "A dwarf escapes his cell, finds his father alone, and shoots him with a crossbow.",
+  "video": {
+    "label": "Tyrion kills Tywin crossbow",
+    "search": "Game of Thrones Tyrion kills Tywin crossbow scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "tyrion_lannister",
+      "role": "Kills his father"
+    },
+    {
+      "id": "tywin_lannister",
+      "role": "Is shot on the privy"
+    },
+    {
+      "id": "varys",
+      "role": "Helps Tyrion escape"
+    },
+    {
+      "id": "jaime_lannister",
+      "role": "Frees his brother"
+    }
+  ],
+  "youtube": {
+    "id": "H-m0YOeEjFk"
+  }
+}

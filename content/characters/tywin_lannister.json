@@ -1,0 +1,15 @@
+{
+  "id": "tywin_lannister",
+  "name": "Tywin Lannister",
+  "house": "House Lannister · Hand of the King",
+  "color": "#b9893a",
+  "src": "got",
+  "bio": "The ruthless head of the richest house, whose only goal is the long reach of his family name.",
+  "video": {
+    "label": "Tywin Lannister",
+    "search": "Game of Thrones Tywin Lannister Hand of the King"
+  },
+  "dies": 300.75,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Tywin_Lannister"
+}

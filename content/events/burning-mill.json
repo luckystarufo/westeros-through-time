@@ -1,0 +1,34 @@
+{
+  "id": "burning-mill",
+  "title": "The Battle of the Burning Mill",
+  "type": "battle",
+  "style": "mill",
+  "src": "hotd",
+  "year": 129.7,
+  "end": 129.8,
+  "place": "The Riverlands",
+  "at": "Stone Mill",
+  "summary": "A river-valley mill becomes the first real clash of the civil war: a dragon, fire, and a small army.",
+  "video": {
+    "label": "Battle of the Burning Mill",
+    "search": "House of the Dragon Battle of the Burning Mill scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "aegon_ii_targaryen",
+      "role": "Leads the army"
+    },
+    {
+      "id": "criston_cole",
+      "role": "Leads the army"
+    },
+    {
+      "id": "sunfyre",
+      "role": "Burns the field"
+    }
+  ],
+  "youtube": {
+    "id": "5HiWVWcu284"
+  }
+}

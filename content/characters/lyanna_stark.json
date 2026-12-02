@@ -1,0 +1,15 @@
+{
+  "id": "lyanna_stark",
+  "name": "Lyanna Stark",
+  "house": "House Stark",
+  "color": "#8aa8c8",
+  "src": "lore",
+  "bio": "The northern girl whose disappearance starts a war.",
+  "video": {
+    "label": "Lyanna Stark",
+    "search": "Game of Thrones Lyanna Stark Tower of Joy"
+  },
+  "dies": 283.45,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Lyanna_Stark"
+}

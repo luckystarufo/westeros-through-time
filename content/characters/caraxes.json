@@ -1,0 +1,16 @@
+{
+  "id": "caraxes",
+  "name": "Caraxes",
+  "house": "Dragon · Daemon's mount",
+  "color": "#a02a2a",
+  "src": "hotd",
+  "bio": "A thin, red dragon, called the Blood Wyrm.",
+  "video": {
+    "label": "Caraxes",
+    "search": "House of the Dragon Caraxes dragon scenes"
+  },
+  "fly": true,
+  "verified": false,
+  "kind": "dragon",
+  "wiki": "https://gameofthrones.fandom.com/wiki/Caraxes"
+}

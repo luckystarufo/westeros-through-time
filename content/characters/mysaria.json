@@ -1,0 +1,14 @@
+{
+  "id": "mysaria",
+  "name": "Mysaria",
+  "house": "The White Worm",
+  "color": "#c8b8d0",
+  "src": "hotd",
+  "bio": "A dancer from Lys who becomes a spy for the Rogue Prince.",
+  "video": {
+    "label": "Mysaria",
+    "search": "House of the Dragon Mysaria White Worm"
+  },
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Mysaria"
+}

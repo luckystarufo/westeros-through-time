@@ -1,0 +1,14 @@
+{
+  "id": "yara_greyjoy",
+  "name": "Yara Greyjoy",
+  "house": "House Greyjoy · Captain of the Iron Fleet",
+  "color": "#5a8a8a",
+  "src": "got",
+  "bio": "The hard-headed daughter of Balon Greyjoy, who leads the iron fleet and backs Daenerys.",
+  "video": {
+    "label": "Yara Greyjoy",
+    "search": "Game of Thrones Yara Greyjoy Iron Fleet Daenerys"
+  },
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Yara_Greyjoy"
+}

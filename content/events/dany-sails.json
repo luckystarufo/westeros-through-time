@@ -1,0 +1,58 @@
+{
+  "id": "dany-sails",
+  "title": "Daenerys sails for Westeros",
+  "type": "voyage",
+  "style": "crossing",
+  "src": "got",
+  "year": 303.1,
+  "end": 303.3,
+  "place": "Narrow Sea",
+  "ll": [5.0, 28.5],
+  "summary": "A queen, with her dragons and a great fleet, sets out across the sea to claim the throne of her fathers.",
+  "video": {
+    "label": "Daenerys sails to Westeros fleet",
+    "search": "Game of Thrones Daenerys sails to Westeros fleet scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "daenerys_targaryen",
+      "role": "Sails for Westeros"
+    },
+    {
+      "id": "tyrion_lannister",
+      "role": "Sails as her Hand"
+    },
+    {
+      "id": "varys",
+      "role": "Sails with the fleet"
+    },
+    {
+      "id": "drogon",
+      "role": "Flies beside the ships"
+    },
+    {
+      "id": "rhaegal",
+      "role": "Flies beside the ships"
+    },
+    {
+      "id": "viserion",
+      "role": "Flies beside the ships"
+    },
+    {
+      "id": "yara_greyjoy",
+      "role": "Commands the Iron Fleet"
+    },
+    {
+      "id": "theon_greyjoy",
+      "role": "Sails with his sister"
+    }
+  ],
+  "journey": {
+    "from": [3.0, 34.0, "Essos coast"],
+    "to": "Dragonstone"
+  },
+  "youtube": {
+    "id": "sUy1AtQzQ3A"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "battle-bastards",
+  "title": "The Battle of the Bastards",
+  "type": "battle",
+  "style": "bastards",
+  "src": "got",
+  "year": 302.7,
+  "end": 302.8,
+  "place": "Winterfell",
+  "at": "Winterfell",
+  "summary": "Two half-brothers' armies meet in a field outside Winterfell. A bloody scrum in a ring of shields, then cavalry arrives from the flank.",
+  "video": {
+    "label": "Battle of the Bastards Jon Snow Ramsay B",
+    "search": "Game of Thrones Battle of the Bastards Jon Snow Ramsay Bolton full battle"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "jon_snow",
+      "role": "Leads the northern army"
+    },
+    {
+      "id": "sansa_stark",
+      "role": "Brings the Knights of the Vale"
+    },
+    {
+      "id": "tormund_giantsbane",
+      "role": "Fights in the line"
+    },
+    {
+      "id": "davos_seaworth",
+      "role": "Fights in the line"
+    },
+    {
+      "id": "brienne_of_tarth",
+      "role": "Fights in the line"
+    }
+  ],
+  "youtube": {
+    "id": "C0WJY2cLEuk",
+    "start": 4,
+    "end": 268
+  }
+}

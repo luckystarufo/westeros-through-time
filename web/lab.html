@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scene lab</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <style>
+    body { margin: 0; background: #0b0907; color: #e6dcc4; font-family: Georgia, serif; display: flex; flex-direction: column; height: 100vh; }
+    header { padding: 10px 16px; border-bottom: 1px solid #2e2720; display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+    h1 { margin: 0; font-size: 1rem; letter-spacing: .12em; text-transform: uppercase; }
+    label { font-size: .85rem; display: flex; align-items: center; gap: 8px; }
+    select, input { font: inherit; background: #1a1612; color: inherit; border: 1px solid #4a3f32; border-radius: 6px; padding: 4px 8px; }
+    input[type=range] { padding: 0; accent-color: #d9a94a; width: 220px; }
+    canvas { flex: 1; width: 100%; min-height: 0; display: block; }
+    #readout { font-variant-numeric: tabular-nums; min-width: 4ch; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Scene lab</h1>
+    <label>Type <select id="type"></select></label>
+    <label>Progress <input id="p" type="range" min="0" max="1000" value="0"> <span id="readout">0.00</span></label>
+    <label><input id="play" type="checkbox" checked> loop</label>
+    <label>Size <input id="size" type="range" min="70" max="320" value="170"></label>
+    <label>Seed <input id="seed" type="number" value="1" min="0" max="99" style="width:5em"></label>
+    <label>Style <select id="style"><option value="">(default)</option><option value="stab">stab</option><option value="public">public</option><option value="poison">poison</option><option value="magic">magic</option><option value="army">army</option><option value="city">city</option><option value="target">target</option><option value="wall">wall</option><option value="court">court</option><option value="wedding">wedding</option><option value="tourney">tourney</option><option value="pyre">pyre</option><option value="stake">stake</option><option value="blaze">blaze</option><option value="revive">revive</option><option value="claim">claim</option><option value="weirwood">weirwood</option><option value="rise">rise</option><option value="hardhome">hardhome</option><option value="door">door</option><option value="lake">lake</option><option value="longnight">longnight</option><option value="bastards">bastards</option><option value="mill">mill</option><option value="tumbleton">tumbleton</option><option value="dragonpit">dragonpit</option><option value="trident">trident</option><option value="ambush">ambush</option><option value="hunt">hunt</option><option value="stepstones">stepstones</option><option value="gullet">gullet</option><option value="crossing">crossing</option><option value="landing">landing</option><option value="conquest">conquest</option><option value="trip">trip</option><option value="ring">ring</option><option value="brawl">brawl</option><option value="tower">tower</option><option value="beach">beach</option><option value="storm">storm</option><option value="rook">rook</option><option value="winterfell">winterfell</option><option value="castleblack">castleblack</option><option value="blackwater">blackwater</option><option value="sept">sept</option></select></label>
+    <label>Ground <select id="ground"><option value="map">real map</option><option value="land">land</option><option value="sea">sea</option></select></label>
+    <label>Place <input id="place" value="King's Landing" style="width:9em"></label>
+    <label>Zoom <select id="zoom"><option>4</option><option>5</option><option selected>6</option><option>7</option></select></label>
+  </header>
+  <canvas id="c"></canvas>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="module" src="src/lab.js"></script>
+</body>
+</html>

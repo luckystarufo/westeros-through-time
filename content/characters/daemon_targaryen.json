@@ -1,0 +1,14 @@
+{
+  "id": "daemon_targaryen",
+  "name": "Daemon Targaryen",
+  "house": "House Targaryen · Rogue Prince",
+  "color": "#b8362a",
+  "src": "hotd",
+  "bio": "The king's brash younger brother, a fine fighter and a restless heir-that-might-have-been.",
+  "video": {
+    "label": "Daemon Targaryen",
+    "search": "House of the Dragon Daemon Targaryen journey Caraxes"
+  },
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Daemon_Targaryen"
+}

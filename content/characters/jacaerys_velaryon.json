@@ -1,0 +1,15 @@
+{
+  "id": "jacaerys_velaryon",
+  "name": "Jacaerys Velaryon",
+  "house": "House Velaryon · Prince",
+  "color": "#3a8a98",
+  "src": "hotd",
+  "bio": "The elder son of Rhaenyra, who carries a message for a mother at war.",
+  "video": {
+    "label": "Jacaerys Velaryon",
+    "search": "House of the Dragon Jacaerys Velaryon Vermax"
+  },
+  "dies": 130.35,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Jacaerys_Velaryon"
+}

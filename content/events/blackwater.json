@@ -1,0 +1,50 @@
+{
+  "id": "blackwater",
+  "title": "The Battle of the Blackwater",
+  "type": "wildfire",
+  "style": "blackwater",
+  "src": "got",
+  "year": 299.8,
+  "end": 299.9,
+  "place": "King's Landing",
+  "at": "King's Landing",
+  "summary": "A fleet sails up the bay to take the capital. The defenders set a burning ship loose among them, and a huge green explosion tears through the fleet.",
+  "video": {
+    "label": "Battle of the Blackwater wildfire explos",
+    "search": "Game of Thrones Battle of the Blackwater wildfire explosion scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "tyrion_lannister",
+      "role": "Plans the defence"
+    },
+    {
+      "id": "stannis_baratheon",
+      "role": "Leads the attacking fleet"
+    },
+    {
+      "id": "davos_seaworth",
+      "role": "Sails with the fleet"
+    },
+    {
+      "id": "sandor_clegane",
+      "role": "Leaves the line"
+    },
+    {
+      "id": "cersei_lannister",
+      "role": "Waits in the keep"
+    },
+    {
+      "id": "joffrey_baratheon",
+      "role": "Leaves the wall"
+    },
+    {
+      "id": "tywin_lannister",
+      "role": "Arrives with a relief army"
+    }
+  ],
+  "youtube": {
+    "id": "W7dIwe5jebk"
+  }
+}

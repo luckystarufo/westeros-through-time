@@ -1,0 +1,30 @@
+{
+  "id": "winterfell-taken",
+  "title": "The Ironborn take Winterfell",
+  "type": "siege",
+  "style": "winterfell",
+  "src": "got",
+  "year": 299.4,
+  "end": 299.5,
+  "place": "Winterfell",
+  "at": "Winterfell",
+  "summary": "With the garrison away, raiders from the islands climb the walls at night and seize the Stark castle with hardly any fight.",
+  "video": {
+    "label": "Theon Greyjoy takes Winterfell",
+    "search": "Game of Thrones Theon Greyjoy takes Winterfell scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "theon_greyjoy",
+      "role": "Takes the castle"
+    },
+    {
+      "id": "bran_stark",
+      "role": "Surrenders the castle"
+    }
+  ],
+  "youtube": {
+    "id": "pFrIdHFS7YU"
+  }
+}

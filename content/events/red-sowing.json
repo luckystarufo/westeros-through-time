@@ -1,0 +1,34 @@
+{
+  "id": "red-sowing",
+  "title": "The Red Sowing",
+  "type": "ritual",
+  "style": "claim",
+  "src": "hotd",
+  "year": 130.1,
+  "end": 130.2,
+  "place": "Dragonstone",
+  "at": "Dragonstone",
+  "summary": "Messengers ride out to find bastards of dragon blood who can claim the island's unclaimed dragons.",
+  "video": {
+    "label": "Red Sowing dragonriders claim dragons",
+    "search": "House of the Dragon Red Sowing dragonriders claim dragons scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "rhaenyra_targaryen",
+      "role": "Calls for new dragonriders"
+    },
+    {
+      "id": "syrax",
+      "role": "Watches the new riders"
+    },
+    {
+      "id": "jacaerys_velaryon",
+      "role": "Brings the new riders"
+    }
+  ],
+  "youtube": {
+    "id": "wVUK71zvCsI"
+  }
+}

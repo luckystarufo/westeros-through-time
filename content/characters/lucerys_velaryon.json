@@ -1,0 +1,15 @@
+{
+  "id": "lucerys_velaryon",
+  "name": "Lucerys Velaryon",
+  "house": "House Velaryon · Prince",
+  "color": "#5a9aa8",
+  "src": "hotd",
+  "bio": "A small, brave boy who rides a dragon too small for the war.",
+  "video": {
+    "label": "Lucerys Velaryon",
+    "search": "House of the Dragon Lucerys Velaryon Arrax"
+  },
+  "dies": 129.25,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Lucerys_Velaryon"
+}

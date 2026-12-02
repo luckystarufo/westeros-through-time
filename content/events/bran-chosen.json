@@ -1,0 +1,50 @@
+{
+  "id": "bran-chosen",
+  "title": "Bran is chosen as king",
+  "type": "ceremony",
+  "style": "court",
+  "src": "got",
+  "year": 305.0,
+  "end": 305.1,
+  "place": "King's Landing",
+  "at": "King's Landing",
+  "summary": "The surviving lords of the realm meet in a great pit and agree to crown a boy who cannot walk.",
+  "video": {
+    "label": "Bran elected king Dragonpit council",
+    "search": "Game of Thrones Bran elected king Dragonpit council scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "bran_stark",
+      "role": "Is chosen as king"
+    },
+    {
+      "id": "tyrion_lannister",
+      "role": "Names him"
+    },
+    {
+      "id": "sansa_stark",
+      "role": "Wins the North's freedom"
+    },
+    {
+      "id": "samwell_tarly",
+      "role": "Proposes the vote"
+    },
+    {
+      "id": "davos_seaworth",
+      "role": "Sits on the council"
+    },
+    {
+      "id": "brienne_of_tarth",
+      "role": "Sits on the council"
+    },
+    {
+      "id": "arya_stark",
+      "role": "Stands among the lords"
+    }
+  ],
+  "youtube": {
+    "id": "-nofq7Ojdlc"
+  }
+}

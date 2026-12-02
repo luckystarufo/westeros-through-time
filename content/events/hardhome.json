@@ -1,0 +1,39 @@
+{
+  "id": "hardhome",
+  "title": "Hardhome",
+  "type": "undead",
+  "style": "hardhome",
+  "src": "got",
+  "year": 301.6,
+  "end": 301.7,
+  "place": "Hardhome",
+  "ll": [
+    36.2,
+    23.0
+  ],
+  "summary": "A wildling harbour is overrun by the dead. The survivors reach the boats while the army of the dead keeps growing.",
+  "video": {
+    "label": "Hardhome battle white walkers",
+    "search": "Game of Thrones Hardhome battle white walkers scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "jon_snow",
+      "role": "Leads the rescue"
+    },
+    {
+      "id": "tormund_giantsbane",
+      "role": "Fights beside him"
+    },
+    {
+      "id": "night_king",
+      "role": "Raises the dead and leads them"
+    }
+  ],
+  "youtube": {
+    "id": "NpSu11n2OKw",
+    "start": 4,
+    "end": 250
+  }
+}

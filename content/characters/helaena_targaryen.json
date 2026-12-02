@@ -1,0 +1,15 @@
+{
+  "id": "helaena_targaryen",
+  "name": "Helaena Targaryen",
+  "house": "House Targaryen · Queen",
+  "color": "#7aaa6a",
+  "src": "hotd",
+  "bio": "A shy princess with dreams that come true.",
+  "video": {
+    "label": "Helaena Targaryen",
+    "search": "House of the Dragon Helaena Targaryen dreams"
+  },
+  "dies": 130.75,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Helaena_Targaryen"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "stepstones",
+  "title": "The war in the Stepstones",
+  "type": "naval",
+  "style": "stepstones",
+  "src": "hotd",
+  "year": 109.0,
+  "end": 110.0,
+  "place": "The Stepstones",
+  "ll": [
+    -2.5,
+    27.5
+  ],
+  "summary": "A prince and his dragon set out to end a pirate king's rule over the island chain, and a long sea war follows.",
+  "video": {
+    "label": "Daemon Crabfeeder Stepstones",
+    "search": "House of the Dragon Daemon Crabfeeder Stepstones scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "daemon_targaryen",
+      "role": "Fights the Crabfeeder"
+    },
+    {
+      "id": "caraxes",
+      "role": "Flies with his rider"
+    },
+    {
+      "id": "corlys_velaryon",
+      "role": "Sails his fleet"
+    },
+    {
+      "id": "mysaria",
+      "role": "Follows the prince"
+    }
+  ],
+  "youtube": {
+    "id": "__LqONNqZy4"
+  }
+}

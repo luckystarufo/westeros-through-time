@@ -1,0 +1,15 @@
+{
+  "id": "melisandre",
+  "name": "Melisandre",
+  "house": "Red Priestess of R'hllor",
+  "color": "#d4503a",
+  "src": "got",
+  "bio": "A red priestess whose flames show her visions of kings and wars.",
+  "video": {
+    "label": "Melisandre",
+    "search": "Game of Thrones Melisandre journey Dragonstone Winterfell"
+  },
+  "dies": 304.55,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Melisandre"
+}

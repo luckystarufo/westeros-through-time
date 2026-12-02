@@ -1,0 +1,15 @@
+{
+  "id": "eddard_stark",
+  "name": "Eddard Stark",
+  "house": "House Stark · Lord of Winterfell",
+  "color": "#8fb7d9",
+  "src": "got",
+  "bio": "An honourable northern lord who leaves Winterfell to serve as Hand of the King, and uncovers a secret that endangers him.",
+  "video": {
+    "label": "Eddard Stark",
+    "search": "Game of Thrones Ned Stark journey King's Landing Hand of the King execution"
+  },
+  "dies": 298.95,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Eddard_Stark"
+}

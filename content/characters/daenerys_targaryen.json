@@ -1,0 +1,16 @@
+{
+  "id": "daenerys_targaryen",
+  "name": "Daenerys Targaryen",
+  "house": "House Targaryen · Mother of Dragons",
+  "color": "#e0b44c",
+  "src": "got",
+  "bio": "The exiled Targaryen heir who returns to Westeros with an army and three dragons to claim her family's throne.",
+  "video": {
+    "label": "Daenerys Targaryen",
+    "search": "Game of Thrones Daenerys Targaryen journey dragons Westeros"
+  },
+  "fly": true,
+  "dies": 304.95,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Daenerys_Targaryen"
+}

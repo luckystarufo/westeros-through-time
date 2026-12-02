@@ -1,0 +1,27 @@
+{
+  "id": "sam-to-oldtown",
+  "title": "Sam sails to Oldtown",
+  "type": "voyage",
+  "style": "trip",
+  "src": "got",
+  "year": 302.0,
+  "end": 302.1,
+  "place": "Castle Black → Oldtown",
+  "ll": [14.16, 13.303],
+  "journey": {
+    "from": "Castle Black",
+    "to": "Oldtown"
+  },
+  "characters": [
+    {
+      "id": "samwell_tarly",
+      "role": "Goes south to become a maester"
+    }
+  ],
+  "summary": "After the old maester's death, a shy steward leaves the Wall with the woman he loves and sails south to the great library to study.",
+  "video": {
+    "label": "Sam sails to Oldtown",
+    "search": "Game of Thrones Samwell Tarly Gilly Oldtown Citadel journey"
+  },
+  "verified": false
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ned-executed",
+  "title": "Ned is executed at the Sept of Baelor",
+  "type": "assassination",
+  "style": "public",
+  "src": "got",
+  "year": 298.9,
+  "end": 299.0,
+  "place": "King's Landing",
+  "at": "King's Landing",
+  "summary": "Before a huge crowd, the Hand of the King is condemned and beheaded by the new boy-king's order.",
+  "video": {
+    "label": "Ned Stark execution Sept of Baelor",
+    "search": "Game of Thrones Ned Stark execution Sept of Baelor scene"
+  },
+  "verified": false,
+  "characters": [
+    {
+      "id": "eddard_stark",
+      "role": "Is beheaded"
+    },
+    {
+      "id": "joffrey_baratheon",
+      "role": "Orders the execution"
+    },
+    {
+      "id": "cersei_lannister",
+      "role": "Watches from the platform"
+    },
+    {
+      "id": "sansa_stark",
+      "role": "Pleads for her father"
+    },
+    {
+      "id": "arya_stark",
+      "role": "Watches from the crowd"
+    },
+    {
+      "id": "varys",
+      "role": "Watches from the court"
+    },
+    {
+      "id": "petyr_baelish",
+      "role": "Stands by"
+    },
+    {
+      "id": "sandor_clegane",
+      "role": "Guards the king"
+    }
+  ],
+  "youtube": {
+    "id": "oyY_2_Zt4c0"
+  }
+}

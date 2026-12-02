@@ -1,0 +1,15 @@
+{
+  "id": "arthur_dayne",
+  "name": "Arthur Dayne",
+  "house": "Kingsguard · Sword of the Morning",
+  "color": "#d8d8d0",
+  "src": "lore",
+  "bio": "The greatest knight of his age, a Kingsguard of unmatched skill.",
+  "video": {
+    "label": "Arthur Dayne",
+    "search": "Game of Thrones Arthur Dayne Sword of the Morning"
+  },
+  "dies": 283.45,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Arthur_Dayne"
+}

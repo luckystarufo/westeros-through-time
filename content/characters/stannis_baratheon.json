@@ -1,0 +1,15 @@
+{
+  "id": "stannis_baratheon",
+  "name": "Stannis Baratheon",
+  "house": "House Baratheon · Lord of Dragonstone",
+  "color": "#e0902a",
+  "src": "got",
+  "bio": "A grim, honest man who believes the crown is his by right, and will sacrifice much to hold it.",
+  "video": {
+    "label": "Stannis Baratheon",
+    "search": "Game of Thrones Stannis Baratheon journey Dragonstone Blackwater Castle Black"
+  },
+  "dies": 301.95,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Stannis_Baratheon"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "viserys_i_targaryen",
+  "name": "Viserys I Targaryen",
+  "house": "House Targaryen · King",
+  "color": "#c9602a",
+  "src": "hotd",
+  "bio": "A gentle king who wants peace, and who names his daughter as heir against everyone's advice.",
+  "video": {
+    "label": "Viserys I Targaryen",
+    "search": "House of the Dragon Viserys I Targaryen king scenes"
+  },
+  "dies": 129.05,
+  "verified": false,
+  "wiki": "https://gameofthrones.fandom.com/wiki/Viserys_I_Targaryen"
+}
