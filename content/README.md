@@ -12,7 +12,7 @@ Field-by-field reference for the files in this folder. The process (how to add o
 | `type` | yes | text | an id from `event-types/` |
 | `style` | no | text | a variant of the type's animation (for example `weirwood` for `ritual`); `trip` (type `voyage`) is a journey that draws nothing |
 | `src` | yes | `got` \| `hotd` \| `lore` | which series (or legend/history) |
-| `year`, `end` | yes | numbers | AC, negative for BC; `end` ≥ `year`; the animation plays from `year` to `end` |
+| `year`, `end` | yes | numbers | AC, negative for BC; `end` ≥ `year`; the animation plays from `year` to `end`. Its tick on the timeline sits at the middle of that span, so jumping to a tick shows the scene at its peak |
 | `place` | yes | text | the place name shown on the card |
 | `at` **or** `ll` | exactly one | text / `[lat, lng]` | `at` = a name from `web/data/geo/locations.geojson` |
 | `summary` | yes | text | 2–3 sentences, your own words |

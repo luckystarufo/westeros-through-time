@@ -28,6 +28,8 @@ function yearToPos(y) {
   }
   return 1;
 }
+// A tick sits at the MIDDLE of its event (the year range of the event, not its start), so jumping to a tick lands on the scene at its peak: not at the first instant, when it has only just begun to fade in
+const midOf = (e) => (e.year + e.end) / 2;
 const fmtYear = (y) => { const r = Math.floor(y); return r < 0 ? `${-r} BC` : `${Math.max(r, 1)} AC`; };
 const fmtRange = (e) => (fmtYear(e.year) === fmtYear(e.end) ? fmtYear(e.year) : `${fmtYear(e.year)} – ${fmtYear(e.end)}`);
 
@@ -221,11 +223,11 @@ function statusOf(o, year) { // the live part of the character card
 
 // ---- timeline decorations ----
 // Two levels of ticks. Level 1 (major events): tall, bright, named on the timeline. Level 2: short, named on hover.
-const majors = SHOWN.filter((e) => e.major).sort((x, y) => x.year - y.year);
+const majors = SHOWN.filter((e) => e.major).sort((x, y) => midOf(x) - midOf(y));
 majors.forEach((e, i) => {
-  const l = yearToPos(e.year) * 100;
-  const nextFlips = majors[i + 1] && yearToPos(majors[i + 1].year) * 100 > 85;
-  const next = majors[i + 1] ? yearToPos(majors[i + 1].year) * 100 - (nextFlips ? 6 : 0) : 100;
+  const l = yearToPos(midOf(e)) * 100;
+  const nextFlips = majors[i + 1] && yearToPos(midOf(majors[i + 1])) * 100 > 85;
+  const next = majors[i + 1] ? yearToPos(midOf(majors[i + 1])) * 100 - (nextFlips ? 6 : 0) : 100;
   const d = document.createElement("div");
   d.textContent = e.short || e.title; d.title = e.title;
   if (l > 85) { d.className = "flip"; d.style.right = 100 - l + "%"; d.style.maxWidth = "12%"; }
@@ -234,14 +236,14 @@ majors.forEach((e, i) => {
 });
 // One tick per start year: events that share a year are concurrent, so they share one tick (both play on the map; hovering names them all).
 const byYear = new Map();
-for (const e of SHOWN) (byYear.get(e.year) ?? byYear.set(e.year, []).get(e.year)).push(e);
+for (const e of SHOWN) (byYear.get(midOf(e)) ?? byYear.set(midOf(e), []).get(midOf(e))).push(e); // keyed by the event's middle: events with the same span share one tick
 for (const [y, list] of byYear) {
   const major = list.find((e) => e.major), lead = major ?? list[0];
   const t = document.createElement("i");
   t.className = `tick ${major ? "lv1" : "lv2"} ${lead.src}${list.length > 1 ? " multi" : ""}`;
   t.style.left = yearToPos(y) * 100 + "%";
   t.dataset.name = list.map((e) => `${e.title} · ${fmtYear(e.year)}`).join("\n");
-  t.onclick = () => { setPos(yearToPos(y) + 1e-6); select(lead); }; // jump there and open a card (this pauses the timeline)
+  t.onclick = () => { setPos(yearToPos(y)); select(lead); }; // jump there and open a card (this pauses the timeline)
   $("ticks").appendChild(t);
 }
 
@@ -454,11 +456,11 @@ for (const [gripId, boxId, kind, mult] of [["card-grip", "card", "event", () => 
 }
 // moving between cards: only one card is open at a time; the mode (events / characters) follows, and the time moves into the event if it is outside it
 const setMode = (m) => { mode = m; for (const r of document.querySelectorAll('#tab-dynamics input[name="dyn"]')) r.checked = r.value === m; syncFilter(); };
-function openEvent(e) { setMode("events"); if (year < e.year || year > e.end) setPos(yearToPos(e.year) + 1e-6); select(e); }
+function openEvent(e) { setMode("events"); if (year < e.year || year > e.end) setPos(yearToPos(midOf(e))); select(e); }
 function openChar(id, fromEvent) {
   const o = chars.find((x) => x.c.id === id); if (!o) return;
   off.delete(id); const cb = document.querySelector(`#cf-list input[data-id="${id}"]`); if (cb) cb.checked = true; // an opened character is shown
-  setMode("characters"); if (fromEvent && (year < fromEvent.year || year > fromEvent.end)) setPos(yearToPos(fromEvent.year) + 1e-6);
+  setMode("characters"); if (fromEvent && (year < fromEvent.year || year > fromEvent.end)) setPos(yearToPos(midOf(fromEvent)));
   updateCharCard.key = null; selectChar(o);
 }
 function closeCards() { selected = null; $("card-player").textContent = ""; $("card").hidden = true; $("char-card").hidden = true; render(); }
@@ -553,13 +555,13 @@ function start() {
 play.onclick = () => (raf ? stop() : start());
 slider.addEventListener("pointerdown", stop);
 
-const yearsOf = (list) => [...new Set(list.map((e) => e.year))].sort((a, b) => a - b);
+const yearsOf = (list) => [...new Set(list.map(midOf))].sort((a, b) => a - b); // the year of each tick: the middle of its event
 const majorYears = yearsOf(SHOWN.filter((e) => e.major));
 const allYears = yearsOf(SHOWN); // ‹ › step through every tick, major and sub-event alike
 function jump(list, dir) {
   stop();
   const y = dir < 0 ? [...list].reverse().find((v) => v < year - 0.001) : list.find((v) => v > year + 0.001);
-  if (y !== undefined) setPos(yearToPos(y) + 1e-6); // +epsilon so float rounding can't land just before the event
+  if (y !== undefined) setPos(yearToPos(y));
 }
 $("prev-major").onclick = () => jump(majorYears, -1);
 $("next-major").onclick = () => jump(majorYears, 1);
